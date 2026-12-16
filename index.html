@@ -1,0 +1,2302 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cocina Práctica en PDF — Recetarios Digitales</title>
+    <meta name="description" content="Desinflámate comiendo rico, sin dietas eternas. Recetarios prácticos en PDF con ingredientes fáciles de conseguir y pago en Bolívares a tasa oficial BCV.">
+    <!-- Etiquetas Open Graph para vista previa en WhatsApp, Instagram y Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cocina Práctica en PDF — Método 21 Días y Recetarios">
+    <meta property="og:description" content="Desinflámate comiendo rico en minutos. Incluye Mini-guía de Desayunos GRATIS con el Método 21 Días y Combos Especiales.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=85">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: '#111827',
+                        inkHover: '#1F2937',
+                        subink: '#1E293B',
+                        muted: '#475569',
+                        soft: '#EFF6F1',
+                        softHover: '#E1EFE5',
+                        sage: '#4D6B53',
+                        leafAccent: '#C87D63',
+                        shell: '#F4FAF6',
+                        shellAlt: '#E9F5ED'
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: #134e2a;
+            background-image:
+                radial-gradient(at 88% 12%, #f4f9c8 0px, transparent 48%),
+                radial-gradient(at 58% 48%, #7ed957 0px, transparent 55%),
+                radial-gradient(at 15% 20%, #155731 0px, transparent 60%),
+                radial-gradient(at 80% 85%, #0d4425 0px, transparent 65%),
+                linear-gradient(160deg, #165932 0%, #4eb849 52%, #0c3d21 100%);
+            background-attachment: fixed;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #111827;
+        }
+        .admin-shell {
+            background: rgba(244, 250, 246, 0.97);
+            backdrop-filter: blur(14px);
+            box-shadow: 0 28px 70px -18px rgba(0, 0, 0, 0.32);
+        }
+        body.mobile-preview-mode #app-wrapper {
+            max-width: 490px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        body.mobile-preview-mode .desktop-only-grid {
+            grid-template-columns: 1fr !important;
+        }
+        body.mobile-preview-mode .desktop-hide-in-mobile {
+            display: none !important;
+        }
+        body.mobile-preview-mode #mobile-bottom-nav {
+            display: flex !important;
+            max-width: 490px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 24px 24px 0 0;
+        }
+        .btn-charcoal {
+            background-color: #111827;
+            color: #FFFFFF;
+            border-radius: 9999px;
+            font-weight: 600;
+            transition: transform 0.18s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 12px 24px -8px rgba(17, 24, 39, 0.32);
+        }
+        .btn-charcoal:hover {
+            background-color: #1F2937;
+            transform: translateY(-1px);
+        }
+        .btn-soft {
+            background-color: rgba(255, 255, 255, 0.88);
+            color: #111827;
+            border-radius: 9999px;
+            font-weight: 600;
+            transition: background-color 0.2s ease;
+        }
+        .btn-soft:hover { background-color: #FFFFFF; }
+        .luminous-card {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 16px 36px -14px rgba(17, 45, 28, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.94);
+        }
+        .plate-shadow { box-shadow: 0 18px 34px -10px rgba(17, 24, 39, 0.24); }
+        @keyframes gentle-float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-6px) rotate(4deg); }
+        }
+        .leaf-float { animation: gentle-float 5s ease-in-out infinite; }
+        .leaf-float-delay { animation: gentle-float 6.2s ease-in-out 1.2s infinite; }
+        @keyframes marquee-ltr {
+            0% { transform: translateX(-50%); }
+            100% { transform: translateX(0%); }
+        }
+        .reviews-marquee-track {
+            display: flex;
+            width: max-content;
+            animation: marquee-ltr 40s linear infinite;
+        }
+        .reviews-marquee-wrapper:hover .reviews-marquee-track { animation-play-state: paused; }
+        @keyframes live-rec-blink {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.3; transform: scale(0.92); }
+        }
+        .live-rec-dot { animation: live-rec-blink 1.5s ease-in-out infinite; }
+        .popular-combo-card {
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 65%, #EEF4F0 100%);
+            box-shadow: 0 24px 48px -14px rgba(17, 24, 39, 0.22);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-ink selection:text-white pb-24 md:pb-12">
+
+    <!-- TOASTS -->
+    <div id="toast-container" class="fixed top-16 right-4 z-[120] flex flex-col gap-2 pointer-events-none max-w-sm"></div>
+
+    <!-- BARRA SUPERIOR -->
+    <div class="bg-ink text-white py-2 px-3 sm:px-6 text-xs sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2 mx-auto sm:mx-0">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span id="top-banner-text" class="font-medium text-white/90 truncate max-w-[210px] sm:max-w-none">Oferta especial por tiempo limitado</span>
+                <span class="inline-flex items-center gap-1 bg-white/15 px-2.5 py-0.5 rounded-full font-mono font-bold text-white">
+                    <i data-lucide="clock" class="w-3 h-3"></i>
+                    <span id="countdown-display">15:00</span>
+                </span>
+            </div>
+            <div class="hidden md:flex items-center gap-1 bg-white/10 p-1 rounded-full text-[11px]">
+                <button type="button" onclick="setViewportMode('desktop')" id="btn-view-desktop" class="px-3 py-1 rounded-full bg-white text-ink font-semibold transition cursor-pointer">Vista Completa</button>
+                <button type="button" onclick="setViewportMode('mobile')" id="btn-view-mobile" class="px-3 py-1 rounded-full text-white/80 hover:text-white font-medium transition cursor-pointer">Teléfono 9:16</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div id="app-wrapper" class="max-w-7xl mx-auto px-3 sm:px-6 pt-4 sm:pt-6 transition-all duration-300">
+
+        <!-- VISTA PÚBLICA -->
+        <div id="public-view" class="overflow-hidden">
+            <!-- HEADER -->
+            <header class="px-4 sm:px-10 pt-3 pb-4 flex items-center justify-between gap-2.5">
+                <a href="#" onclick="handleSecretLogoTap(event)" class="inline-flex items-center justify-center group" aria-label="Inicio">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-white/90 backdrop-blur-md shadow-sm border border-white/60 flex items-center justify-center group-hover:scale-105 transition-transform">
+                        <svg viewBox="0 0 100 100" class="w-7 h-7 sm:w-8 sm:h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M26 83 C24 64, 29 44, 44 32 C56 23, 71 20, 80 11 C76 22, 66 33, 52 43 C39 52, 31 66, 28 83 Z" fill="#6E7F68"/>
+                            <path d="M31 78 C34 63, 42 51, 54 43 C66 34, 76 24, 81 13 C83 31, 74 50, 58 60 C47 67, 37 71, 31 78 Z" fill="#6E7F68"/>
+                            <path d="M37 75 C45 66, 56 64, 67 58 C76 53, 83 44, 86 33 C85 47, 78 59, 66 65 C55 70, 45 71, 37 75 Z" fill="#C87D63"/>
+                        </svg>
+                    </div>
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-white bg-black/25 backdrop-blur-md px-6 py-2.5 rounded-full border border-white/15 desktop-hide-in-mobile">
+                    <a href="#producto-estrella" class="hover:text-lime-200 transition">Método 21 Días</a>
+                    <a href="#combos" class="hover:text-lime-200 transition">Combos</a>
+                    <a href="#guias" class="hover:text-lime-200 transition">Guías PDF</a>
+                    <a href="#resenas" class="hover:text-lime-200 transition">Reseñas</a>
+                </nav>
+
+                <div class="flex items-center gap-1.5 sm:gap-2">
+                    <span title="Tasa oficial del Banco Central de Venezuela (BCV)" class="hidden xl:inline-flex items-center gap-1.5 text-xs bg-white/95 text-subink px-3.5 py-2 rounded-full font-semibold border border-slate-200/80 desktop-hide-in-mobile">
+                        <span id="header-bcv-dot" class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                        <span>Tasa BCV:</span>
+                        <strong id="header-rate-display" class="text-ink font-mono">--</strong>
+                        <span>Bs/$</span>
+                    </span>
+                    <button type="button" onclick="openMyOrderModal()" class="text-xs px-3 sm:px-3.5 py-2.5 rounded-full bg-soft hover:bg-softHover text-ink font-semibold transition flex items-center gap-1.5 cursor-pointer">
+                        <i data-lucide="file-check-2" class="w-3.5 h-3.5"></i>
+                        <span>Mi Pedido</span>
+                    </button>
+                    <button type="button" onclick="toggleCart(true)" class="btn-charcoal px-3.5 sm:px-5 py-2.5 text-xs sm:text-sm flex items-center gap-2 cursor-pointer">
+                        <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                        <span class="hidden sm:inline">Carrito</span>
+                        <span id="cart-count-badge" class="bg-white text-ink text-[11px] w-5 h-5 rounded-full flex items-center justify-center font-extrabold">0</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- HERO -->
+            <section class="px-4 sm:px-10 pt-3 pb-12 sm:pb-16">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center desktop-only-grid">
+                    <div class="lg:col-span-6 space-y-6">
+                        <div class="space-y-3">
+                            <div class="inline-flex items-center gap-2 bg-black/25 backdrop-blur-md border border-white/20 text-emerald-50 px-3.5 py-1.5 rounded-full text-[11px] font-semibold">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                                <span>Pagos en Bs a Tasa Oficial BCV: <strong id="hero-bcv-rate-inline" class="text-white font-mono">--</strong> Bs/$</span>
+                            </div>
+                            <h1 class="text-3xl sm:text-5xl xl:text-[50px] leading-[1.1] tracking-tight text-white drop-shadow-sm">
+                                <span id="hero-title-bold" class="font-extrabold block">Desinflámate comiendo rico,</span>
+                                <span id="hero-title-light" class="font-light text-emerald-50 block">sin dietas eternas</span>
+                            </h1>
+                            <p id="hero-subtitle" class="text-sm sm:text-base text-emerald-50/95 max-w-lg leading-relaxed">
+                                Soluciones prácticas en PDF para cocinar en minutos y sentirte ligera, con energía y cuidar tu cuerpo.
+                            </p>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-3">
+                            <a href="#combos" class="btn-charcoal px-6 sm:px-7 py-3.5 sm:py-4 text-xs sm:text-sm inline-flex items-center gap-2">
+                                <span>Ver combos en oferta</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                            <button type="button" onclick="buyNowById('metodo-21')" class="btn-soft px-5 sm:px-6 py-3.5 sm:py-4 text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 cursor-pointer border border-white/70">
+                                <span>Método 21 días - Desinflámate $<span id="hero-star-price">7</span></span>
+                            </button>
+                        </div>
+
+                        <div class="relative pt-3 pb-1 flex flex-col items-center sm:items-start">
+                            <div class="relative flex items-center justify-center">
+                                <svg class="leaf-float absolute -left-4 bottom-6 w-11 h-11 text-lime-200/80 pointer-events-none z-10" viewBox="0 0 64 64" fill="currentColor"><path d="M12 52C10 34 22 16 48 12C46 36 30 50 12 52Z"/></svg>
+                                <svg class="leaf-float-delay absolute -right-5 bottom-10 w-10 h-10 text-lime-200/75 pointer-events-none z-10" viewBox="0 0 64 64" fill="currentColor"><path d="M52 50C32 52 16 38 14 14C36 16 50 30 52 50Z"/></svg>
+                                <div class="relative w-60 h-60 sm:w-72 sm:h-72 rounded-full p-2.5 bg-white plate-shadow">
+                                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85" alt="Plato saludable" class="w-full h-full object-cover rounded-full">
+                                </div>
+                            </div>
+
+                            <button type="button" onclick="goToDecemberGuide()" class="group relative z-20 -mt-7 sm:ml-4 max-w-[340px] bg-white/95 hover:bg-ink text-ink hover:text-white border border-slate-200/90 shadow-xl rounded-2xl px-4 py-3 text-left transition-all duration-200 cursor-pointer flex items-center gap-3">
+                                <span class="w-9 h-9 rounded-full bg-ink text-white group-hover:bg-white group-hover:text-ink flex items-center justify-center shrink-0 transition-colors">
+                                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                                </span>
+                                <span class="text-xs leading-snug font-semibold block">
+                                    Sobrevive en diciembre sin inflamarte ni subir de peso —
+                                    <strong class="font-extrabold underline decoration-leafAccent underline-offset-2">Obtener guía por $<span id="hero-dec-price">6</span></strong>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 space-y-5">
+                        <div class="flex items-center justify-between sm:justify-start gap-1.5 bg-white/80 p-1.5 rounded-full border border-slate-200/80 w-full sm:w-fit">
+                            <button type="button" onclick="setHeroCategory('star')" id="hero-cat-star" class="hero-cat-btn flex-1 sm:flex-initial px-4 py-2 rounded-full bg-ink text-white font-bold text-xs transition cursor-pointer whitespace-nowrap">Método 21 Días</button>
+                            <button type="button" onclick="setHeroCategory('combos')" id="hero-cat-combos" class="hero-cat-btn flex-1 sm:flex-initial px-4 py-2 rounded-full text-subink hover:bg-soft font-semibold text-xs transition cursor-pointer whitespace-nowrap">Combos</button>
+                            <button type="button" onclick="setHeroCategory('guides')" id="hero-cat-guides" class="hero-cat-btn flex-1 sm:flex-initial px-4 py-2 rounded-full text-subink hover:bg-soft font-semibold text-xs transition cursor-pointer whitespace-nowrap">Guías PDF</button>
+                        </div>
+
+                        <div id="hero-cards-grid" class="grid grid-cols-2 gap-x-4 gap-y-12 pt-10 items-stretch"></div>
+
+                        <div class="pt-1 flex items-center justify-between bg-white/90 border border-slate-200/80 rounded-full pl-5 pr-2 py-2 shadow-xs">
+                            <span class="text-xs font-bold text-subink">Explorar catálogo completo en PDF</span>
+                            <a href="#producto-estrella" class="w-10 h-10 rounded-full bg-ink hover:bg-inkHover text-white flex items-center justify-center transition-transform">
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RESEÑAS -->
+            <section id="resenas" class="border-y border-white/20 py-5 overflow-hidden reviews-marquee-wrapper">
+                <div id="reviews-track" class="reviews-marquee-track gap-4 px-3"></div>
+            </section>
+
+            <!-- PRODUCTO ESTRELLA -->
+            <section id="producto-estrella" class="px-4 sm:px-10 py-14 sm:py-16">
+                <div class="luminous-card rounded-[28px] p-6 sm:p-10">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center desktop-only-grid">
+                        <div class="lg:col-span-5 flex justify-center">
+                            <div class="w-60 h-60 sm:w-72 sm:h-72 rounded-full p-2.5 bg-shellAlt plate-shadow">
+                                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=85" alt="Método de 21 Días" class="w-full h-full object-cover rounded-full">
+                            </div>
+                        </div>
+                        <div class="lg:col-span-7 space-y-5">
+                            <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-ink text-white text-xs font-extrabold uppercase tracking-wider">PRODUCTO ESTRELLA</span>
+                            <h2 class="text-3xl sm:text-4xl tracking-tight text-ink">
+                                <span class="font-extrabold">Método de 21 Días</span>
+                                <span class="font-light text-subink block sm:inline"> · 58 Comidas Prácticas</span>
+                            </h2>
+                            <p class="text-sm sm:text-base text-muted leading-relaxed">
+                                Organiza tres semanas completas de desayunos, almuerzos y cenas con <strong>58 recetas prácticas paso a paso</strong>, diseñadas con ingredientes cotidianos fáciles de conseguir en cualquier mercado local.
+                            </p>
+                            <div class="bg-soft border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-2xl bg-ink text-white flex items-center justify-center shrink-0">
+                                    <i data-lucide="gift" class="w-5 h-5"></i>
+                                </div>
+                                <div class="space-y-1">
+                                    <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider bg-sage text-white px-2.5 py-0.5 rounded-full">Regalo Exclusivo Incluido — GRATIS</span>
+                                    <h3 class="font-bold text-sm sm:text-base text-ink">Mini-guía de Desayunos Prácticos</h3>
+                                    <p class="text-xs sm:text-sm text-muted">La recibes <strong>completamente gratis</strong> al adquirir el Método de 21 Días o cualquiera de nuestros combos especiales.</p>
+                                </div>
+                            </div>
+                            <div class="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                                <button type="button" onclick="buyNowById('metodo-21')" class="btn-charcoal flex-1 py-4 px-7 text-sm sm:text-base inline-flex items-center justify-center gap-2.5 cursor-pointer">
+                                    <span>Comprar Ahora — $<span id="star-price-usd">7.00</span></span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </button>
+                                <button type="button" onclick="addToCart('metodo-21')" class="btn-soft py-4 px-6 border border-slate-200 text-sm inline-flex items-center justify-center gap-2 cursor-pointer">
+                                    <i data-lucide="plus" class="w-4 h-4"></i>
+                                    <span>Agregar al carrito</span>
+                                </button>
+                            </div>
+                            <p class="text-xs text-muted">
+                                Monto a Tasa Oficial BCV: <strong id="star-price-bs" class="text-ink">Calculando...</strong> • Reporte de pago directo en esta página adjuntando tu capture.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- COMBOS ESPECIALES -->
+            <section id="combos" class="px-4 sm:px-10 py-10 sm:py-14">
+                <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                    <div class="flex flex-wrap items-center justify-center gap-2.5">
+                        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-ink text-white text-xs font-extrabold uppercase tracking-wider shadow-md">
+                            <span class="live-rec-dot inline-block w-2.5 h-2.5 rounded-full bg-red-500"></span>
+                            <span>AHORRA EN PAQUETE</span>
+                        </div>
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 border border-slate-200/90 shadow-xs text-ink">
+                            <i data-lucide="clock" class="w-3.5 h-3.5 text-subink"></i>
+                            <span class="text-[11px] font-semibold text-muted uppercase">Expira en</span>
+                            <div class="inline-flex items-center gap-1 font-mono text-xs sm:text-sm font-extrabold text-ink">
+                                <span id="combos-cd-h" class="bg-soft px-1.5 py-0.5 rounded-md border border-slate-200/80">01</span>:
+                                <span id="combos-cd-m" class="bg-soft px-1.5 py-0.5 rounded-md border border-slate-200/80">00</span>:
+                                <span id="combos-cd-s" class="bg-soft px-1.5 py-0.5 rounded-md border border-slate-200/80">00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl text-white drop-shadow-sm pt-1">
+                        <span class="font-extrabold">Combos</span> <span class="font-light text-emerald-50">Especiales</span>
+                    </h2>
+                    <p class="text-xs sm:text-sm text-emerald-50/95">Todos incluyen la <strong>Mini-guía de Desayunos gratis</strong>.</p>
+                </div>
+                <div id="combos-grid" class="grid grid-cols-1 md:grid-cols-3 gap-x-6 gap-y-16 pt-8 items-stretch desktop-only-grid"></div>
+            </section>
+
+            <!-- GUÍAS INDIVIDUALES -->
+            <section id="guias" class="px-4 sm:px-10 py-10 sm:py-16">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-3">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-widest text-lime-200">Catálogo Individual</span>
+                        <h2 class="text-3xl sm:text-4xl text-white drop-shadow-sm mt-1">
+                            <span class="font-extrabold">Guías</span> <span class="font-light text-emerald-50">en PDF</span>
+                        </h2>
+                    </div>
+                    <p class="text-xs sm:text-sm text-emerald-50/90 max-w-sm">Recetarios prácticos listos para consultar desde tu teléfono, tablet o computadora.</p>
+                </div>
+                <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-14 pt-8 desktop-only-grid"></div>
+            </section>
+
+            <!-- FAQ -->
+            <section id="preguntas" class="px-4 sm:px-10 py-10 sm:py-14">
+                <div class="max-w-3xl mx-auto space-y-6">
+                    <h2 class="text-2xl sm:text-3xl text-white text-center drop-shadow-sm">
+                        <span class="font-extrabold">Preguntas</span> <span class="font-light text-emerald-50">Frecuentes</span>
+                    </h2>
+                    <div class="space-y-3">
+                        <details class="group luminous-card rounded-2xl p-5">
+                            <summary class="flex items-center justify-between font-bold text-sm text-ink cursor-pointer list-none">
+                                <span>¿Cómo reporto mi Pago Móvil y recibo mis guías PDF?</span>
+                                <i data-lucide="chevron-down" class="w-4 h-4 text-muted group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-xs sm:text-sm text-muted mt-3 leading-relaxed">Agregas tus guías al carrito, realizas el Pago Móvil al Banco de Venezuela al monto exacto en Bolívares calculado automáticamente a tasa oficial del BCV, adjuntas el capture desde tu teléfono o computadora y pulsas "Enviar Reporte de Pago". En "Mi Pedido" podrás consultar tu estado y descargar tus PDFs al confirmarse.</p>
+                        </details>
+                        <details class="group luminous-card rounded-2xl p-5">
+                            <summary class="flex items-center justify-between font-bold text-sm text-ink cursor-pointer list-none">
+                                <span>¿La Mini-guía de Desayunos se vende por separado?</span>
+                                <i data-lucide="chevron-down" class="w-4 h-4 text-muted group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-xs sm:text-sm text-muted mt-3 leading-relaxed">No se vende por separado; va incluida gratis con el Método de 21 Días y con cualquiera de los Combos Especiales.</p>
+                        </details>
+                        <details class="group luminous-card rounded-2xl p-5">
+                            <summary class="flex items-center justify-between font-bold text-sm text-ink cursor-pointer list-none">
+                                <span>¿Son ingredientes fáciles de conseguir en Venezuela?</span>
+                                <i data-lucide="chevron-down" class="w-4 h-4 text-muted group-open:rotate-180 transition-transform"></i>
+                            </summary>
+                            <p class="text-xs sm:text-sm text-muted mt-3 leading-relaxed">Sí, todas las preparaciones usan ingredientes cotidianos disponibles en mercados municipales, abastos y supermercados del país.</p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="border-t border-white/20 px-4 sm:px-10 py-10 space-y-6">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <span class="text-white font-extrabold text-sm">Cocina Práctica en PDF</span>
+                    <div class="flex flex-wrap items-center gap-5 text-xs font-semibold text-emerald-50/95">
+                        <a href="#producto-estrella" class="hover:text-white">Método 21 Días</a>
+                        <a href="#combos" class="hover:text-white">Combos</a>
+                        <a href="#guias" class="hover:text-white">Guías PDF</a>
+                        <button type="button" onclick="openMyOrderModal()" class="hover:text-white cursor-pointer">Consultar Mi Pedido</button>
+                    </div>
+                </div>
+                <div class="bg-black/25 backdrop-blur-md border border-white/15 rounded-2xl p-4 text-xs text-emerald-50/90 leading-relaxed">
+                    <strong class="text-white">Aviso Informativo:</strong> Material digital informativo y gastronómico de cocina práctica para el hogar. No sustituye diagnóstico ni consulta médica o nutricional profesional. Conversión referencial basada en la tasa oficial del Banco Central de Venezuela (BCV).
+                </div>
+                <div class="flex flex-col sm:flex-row items-center justify-between text-[11px] text-emerald-100/80 gap-2">
+                    <span>© 2026 Recetarios de Cocina Práctica en PDF.</span>
+                    <span>Pago Móvil Banco de Venezuela (0102) • Tasa Oficial BCV</span>
+                </div>
+            </footer>
+        </div>
+
+        <!-- PANEL ADMINISTRADOR -->
+        <div id="admin-view" class="hidden admin-shell rounded-[32px] overflow-hidden border border-white/85">
+            <header class="bg-ink text-white px-5 sm:px-8 py-5 flex flex-wrap items-center justify-between gap-4">
+                <div>
+                    <span class="bg-white/15 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider">Panel Admin</span>
+                    <h1 class="text-base sm:text-lg font-extrabold mt-0.5">Gestión de Pedidos, Captures y Catálogo</h1>
+                </div>
+                <button type="button" onclick="exitAdminView()" class="px-5 py-2.5 rounded-full bg-white text-ink hover:bg-soft text-xs font-bold inline-flex items-center gap-1.5 transition cursor-pointer">
+                    <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+                    <span>Volver a la Landing</span>
+                </button>
+            </header>
+
+            <div class="p-5 sm:p-8 space-y-6">
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                    <div class="bg-white rounded-2xl p-4 border border-slate-200/80">
+                        <span class="text-[11px] text-muted">Total Pedidos</span>
+                        <p id="kpi-total-orders" class="text-xl sm:text-2xl font-extrabold text-ink mt-1">0</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 border border-slate-200/80">
+                        <span class="text-[11px] text-muted">Pendientes</span>
+                        <p id="kpi-pending-count" class="text-xl sm:text-2xl font-extrabold text-amber-600 mt-1">0</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 border border-slate-200/80">
+                        <span class="text-[11px] text-muted">Confirmados</span>
+                        <p id="kpi-confirmed-count" class="text-xl sm:text-2xl font-extrabold text-emerald-700 mt-1">0</p>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 border border-slate-200/80">
+                        <span class="text-[11px] text-muted">Ingresos Confirmados</span>
+                        <p id="kpi-revenue-usd" class="text-xl sm:text-2xl font-extrabold text-ink mt-1">$0.00</p>
+                        <span id="kpi-revenue-bs" class="text-[11px] text-sage font-bold">Bs. 0,00</span>
+                    </div>
+                </div>
+
+                <div class="flex gap-2 overflow-x-auto pb-2">
+                    <button type="button" onclick="switchAdminTab('orders')" id="admin-tab-orders" class="admin-nav-btn px-4 py-2.5 rounded-full text-xs font-bold bg-ink text-white shrink-0 cursor-pointer">1. Pedidos y Captures</button>
+                    <button type="button" onclick="switchAdminTab('products')" id="admin-tab-products" class="admin-nav-btn px-4 py-2.5 rounded-full text-xs font-bold bg-white text-subink border border-slate-200 shrink-0 cursor-pointer">2. Productos y Precios</button>
+                    <button type="button" onclick="switchAdminTab('pdfs')" id="admin-tab-pdfs" class="admin-nav-btn px-4 py-2.5 rounded-full text-xs font-bold bg-white text-subink border border-slate-200 shrink-0 cursor-pointer">3. Enlaces PDF</button>
+                    <button type="button" onclick="switchAdminTab('settings')" id="admin-tab-settings" class="admin-nav-btn px-4 py-2.5 rounded-full text-xs font-bold bg-white text-subink border border-slate-200 shrink-0 cursor-pointer">4. Configuración y Make</button>
+                    <button type="button" onclick="switchAdminTab('remarketing')" id="admin-tab-remarketing" class="admin-nav-btn px-4 py-2.5 rounded-full text-xs font-bold bg-white text-subink border border-slate-200 shrink-0 cursor-pointer">5. Remarketing CRM</button>
+                </div>
+
+                <!-- TAB 1: PEDIDOS -->
+                <div id="admin-sec-orders" class="admin-section space-y-4">
+                    <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <div>
+                                <h2 class="text-lg font-extrabold text-ink">Verificación de Captures de Pago Móvil</h2>
+                                <p class="text-xs text-muted">Filtra por estado o busca por Cédula, WhatsApp o Referencia.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-1.5">
+                                <button type="button" onclick="setOrdersFilter('Todos')" id="ord-filter-Todos" class="ord-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-ink text-white cursor-pointer">Todos</button>
+                                <button type="button" onclick="setOrdersFilter('Pendiente')" id="ord-filter-Pendiente" class="ord-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-soft text-subink cursor-pointer">Pendientes</button>
+                                <button type="button" onclick="setOrdersFilter('Confirmado')" id="ord-filter-Confirmado" class="ord-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-soft text-subink cursor-pointer">Confirmados</button>
+                                <button type="button" onclick="setOrdersFilter('Rechazado')" id="ord-filter-Rechazado" class="ord-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-soft text-subink cursor-pointer">Rechazados</button>
+                            </div>
+                        </div>
+                        <input type="text" id="admin-orders-search" oninput="renderAdminOrdersList()" placeholder="Buscar por nombre, cédula, teléfono o referencia..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 bg-soft/60 focus:bg-white text-xs font-medium focus:outline-none focus:border-ink">
+                        <div id="admin-orders-list" class="space-y-3"></div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: PRODUCTOS -->
+                <div id="admin-sec-products" class="admin-section hidden space-y-4">
+                    <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <div>
+                                <h2 class="text-lg font-extrabold text-ink">Editar Productos y Precios (USD)</h2>
+                                <p class="text-xs text-muted">Actualiza automáticamente la conversión en Bolívares en toda la página.</p>
+                            </div>
+                            <button type="button" onclick="saveProductsCatalog()" class="btn-charcoal px-6 py-3 text-xs cursor-pointer">Guardar Catálogo</button>
+                        </div>
+                        <div id="admin-products-editor" class="space-y-3"></div>
+                    </div>
+                </div>
+
+                <!-- TAB 3: ENLACES PDF -->
+                <div id="admin-sec-pdfs" class="admin-section hidden space-y-5">
+                    <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <div>
+                                <h2 class="text-lg font-extrabold text-ink">Enlaces de Descarga PDF</h2>
+                                <p class="text-xs text-muted">Configura la URL (Google Drive, Mega, Dropbox) que verá el cliente cuando su pedido pase a Confirmado.</p>
+                            </div>
+                            <button type="button" onclick="savePdfLinksConfig()" class="btn-charcoal px-6 py-3 text-xs cursor-pointer">Guardar Enlaces</button>
+                        </div>
+                        <div id="admin-pdf-links-editor" class="space-y-3"></div>
+                    </div>
+                </div>
+
+                <!-- TAB 4: CONFIGURACIÓN Y MAKE -->
+                <div id="admin-sec-settings" class="admin-section hidden space-y-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 space-y-4 text-xs">
+                            <h3 class="text-base font-extrabold text-ink">Tasa Oficial BCV ($/Bs) y Reloj</h3>
+                            <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3.5 space-y-2.5">
+                                <label class="flex items-center justify-between gap-2 cursor-pointer">
+                                    <span class="font-extrabold text-emerald-900">Sincronizar automáticamente con BCV ($)</span>
+                                    <input type="checkbox" id="admin-auto-bcv" onchange="toggleAutoBcv(this.checked)" class="w-4 h-4 accent-emerald-700">
+                                </label>
+                                <p id="admin-bcv-status" class="text-[11px] text-emerald-800 leading-snug">Consultando tasa oficial BCV...</p>
+                                <button type="button" onclick="syncBcvRateNow(true)" class="btn-charcoal px-4 py-2 text-xs inline-flex items-center gap-1.5 cursor-pointer">
+                                    <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+                                    <span>Actualizar Tasa BCV ahora</span>
+                                </button>
+                            </div>
+                            <div class="space-y-1.5">
+                                <label class="font-bold block text-ink">Tasa activa / respaldo manual (Bs por $1 USD)</label>
+                                <div class="flex gap-2">
+                                    <input type="number" step="0.01" id="admin-input-rate" class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-200 font-mono font-bold">
+                                    <button type="button" onclick="saveExchangeRate()" class="btn-soft border border-slate-300 px-4 py-2.5 text-xs font-bold cursor-pointer">Fijar Manual</button>
+                                </div>
+                            </div>
+                            <div class="space-y-1.5">
+                                <label class="font-bold block text-ink">Minutos del Cronómetro Superior</label>
+                                <div class="flex gap-2">
+                                    <input type="number" min="1" max="120" id="admin-input-timer" class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-200 font-mono font-bold">
+                                    <button type="button" onclick="saveTimerMinutes()" class="btn-soft border border-slate-300 px-4 py-2.5 text-xs font-bold cursor-pointer">Reiniciar</button>
+                                </div>
+                            </div>
+                            <div class="pt-2 border-t border-slate-100 space-y-2">
+                                <h4 class="font-extrabold text-sm text-ink">Textos Portada</h4>
+                                <input type="text" id="cfg-banner-text" placeholder="Texto barra superior" class="w-full px-3.5 py-2 rounded-xl border border-slate-200">
+                                <input type="text" id="cfg-hero-bold" placeholder="Titular negrita" class="w-full px-3.5 py-2 rounded-xl border border-slate-200">
+                                <input type="text" id="cfg-hero-light" placeholder="Titular ligero" class="w-full px-3.5 py-2 rounded-xl border border-slate-200">
+                                <textarea id="cfg-hero-subtitle" rows="2" placeholder="Subtítulo" class="w-full px-3.5 py-2 rounded-xl border border-slate-200"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 space-y-3 text-xs">
+                            <h3 class="text-base font-extrabold text-ink">Webhook Make, Correo y Pago Móvil</h3>
+                            <div>
+                                <label class="font-bold block mb-1">Correo destino para reportes</label>
+                                <div class="flex gap-2">
+                                    <input type="email" id="cfg-admin-email" class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-200 font-mono">
+                                    <button type="button" onclick="sendTestPaymentReport()" class="btn-charcoal px-4 py-2.5 text-xs font-bold shrink-0 cursor-pointer">Probar envío a Make</button>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="font-bold block mb-1">URL Webhook de Make (Reportes de Pago)</label>
+                                <input type="url" id="cfg-email-webhook-url" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 font-mono">
+                            </div>
+                            <div id="make-diagnostic-box" class="hidden rounded-2xl p-3.5 border text-xs leading-relaxed"></div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+                                <div>
+                                    <label class="font-bold block mb-1">Banco Receptor</label>
+                                    <input type="text" id="cfg-pm-bank" class="w-full px-3.5 py-2 rounded-xl border border-slate-200">
+                                </div>
+                                <div>
+                                    <label class="font-bold block mb-1">Teléfono Pago Móvil</label>
+                                    <input type="text" id="cfg-pm-phone" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 font-mono">
+                                </div>
+                                <div>
+                                    <label class="font-bold block mb-1">Cédula / RIF</label>
+                                    <input type="text" id="cfg-pm-id" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 font-mono">
+                                </div>
+                                <div>
+                                    <label class="font-bold block mb-1">WhatsApp Flotante (sin +)</label>
+                                    <input type="text" id="cfg-whatsapp" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 font-mono">
+                                </div>
+                            </div>
+                            <div class="pt-2 flex justify-end">
+                                <button type="button" onclick="saveGeneralSettings()" class="btn-charcoal px-6 py-3 text-xs cursor-pointer">Guardar Configuración</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 5: REMARKETING -->
+                <div id="admin-sec-remarketing" class="admin-section hidden space-y-4">
+                    <div class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/80 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <div>
+                                <h3 class="text-lg font-extrabold text-ink">Remarketing CRM & Exportación CSV</h3>
+                                <p class="text-xs text-muted">Haz seguimiento por WhatsApp en un clic.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <button type="button" onclick="filterRemarketing('pending')" id="rm-filter-pending" class="rm-btn px-3.5 py-2 rounded-full text-xs font-bold bg-ink text-white cursor-pointer">Pendientes</button>
+                                <button type="button" onclick="filterRemarketing('confirmed')" id="rm-filter-confirmed" class="rm-btn px-3.5 py-2 rounded-full text-xs font-bold bg-soft text-subink cursor-pointer">Confirmados</button>
+                                <button type="button" onclick="filterRemarketing('contacts')" id="rm-filter-contacts" class="rm-btn px-3.5 py-2 rounded-full text-xs font-bold bg-soft text-subink cursor-pointer">Borradores</button>
+                                <button type="button" onclick="exportRemarketingCSV()" class="btn-soft border border-slate-300 px-4 py-2 text-xs font-bold cursor-pointer">Exportar CSV</button>
+                            </div>
+                        </div>
+                        <input type="text" id="rm-template-input" value="Hola {nombre}, te escribimos de Cocina Práctica en PDF para ayudarte con tus recetarios." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-soft/60 text-xs">
+                        <div id="remarketing-list" class="space-y-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a id="floating-whatsapp-btn" href="https://wa.me/584242718484?text=Hola%2C%20tengo%20una%20consulta%20sobre%20las%20gu%C3%ADas%20de%20cocina%20pr%C3%A1ctica%20en%20PDF" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="fixed bottom-24 md:bottom-7 right-4 sm:right-6 z-40 group flex items-center gap-2.5">
+        <span class="hidden sm:inline-block opacity-0 group-hover:opacity-100 transition-all duration-200 bg-ink text-white text-xs font-bold px-3.5 py-2 rounded-full shadow-lg pointer-events-none">¿Dudas? Escríbenos</span>
+        <span class="w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-xl flex items-center justify-center transition-transform duration-200 group-hover:scale-105">
+            <i data-lucide="message-circle" class="w-7 h-7"></i>
+        </span>
+    </a>
+
+    <!-- BARRA MÓVIL INFERIOR -->
+    <nav id="mobile-bottom-nav" class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-slate-200 px-3 py-2 flex items-center justify-around text-[11px] font-bold text-subink">
+        <a href="#" class="flex flex-col items-center gap-0.5 py-1 px-2"><i data-lucide="home" class="w-4 h-4"></i><span>Inicio</span></a>
+        <a href="#combos" class="flex flex-col items-center gap-0.5 py-1 px-2"><i data-lucide="layers" class="w-4 h-4"></i><span>Combos</span></a>
+        <button type="button" onclick="openMyOrderModal()" class="flex flex-col items-center gap-0.5 py-1 px-2 cursor-pointer"><i data-lucide="file-check-2" class="w-4 h-4"></i><span>Mi Pedido</span></button>
+        <button type="button" onclick="toggleCart(true)" class="flex flex-col items-center gap-0.5 py-1.5 px-3.5 rounded-full bg-ink text-white cursor-pointer"><i data-lucide="shopping-bag" class="w-4 h-4"></i><span>Carrito (<span id="mobile-nav-cart-count">0</span>)</span></button>
+    </nav>
+
+    <!-- OVERLAY Y DRAWER DEL CARRITO -->
+    <div id="cart-overlay" onclick="handleCloseCart()" class="fixed inset-0 bg-ink/55 backdrop-blur-xs z-50 hidden"></div>
+
+    <aside id="cart-drawer" class="fixed bottom-0 sm:top-0 right-0 h-[93vh] sm:h-full w-full sm:max-w-lg bg-shell rounded-t-[32px] sm:rounded-none z-50 shadow-2xl transform translate-y-full sm:translate-y-0 sm:translate-x-full transition-transform duration-300 flex flex-col overflow-hidden">
+        <div class="bg-ink text-white px-6 py-4 flex items-center justify-between shrink-0">
+            <div class="flex items-center gap-2.5">
+                <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                <h3 class="font-extrabold text-base sm:text-lg">Carrito & Reporte de Pago</h3>
+            </div>
+            <button type="button" onclick="handleCloseCart()" class="p-2 rounded-full hover:bg-white/10 transition cursor-pointer" aria-label="Cerrar"><i data-lucide="x" class="w-5 h-5"></i></button>
+        </div>
+
+        <div class="flex-1 overflow-y-auto p-5 sm:p-6 space-y-5">
+            <div id="order-receipt-screen" class="hidden space-y-4"></div>
+
+            <div id="checkout-active-flow" class="space-y-5">
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <h4 class="text-xs font-extrabold uppercase tracking-wider text-muted">1. Resumen de tus Guías PDF</h4>
+                        <button type="button" onclick="openMyOrderModal()" class="text-xs font-bold text-ink underline cursor-pointer">¿Ya pagaste? Ver Mi Pedido</button>
+                    </div>
+                    <div id="cart-items-container" class="space-y-2.5"></div>
+                </div>
+
+                <div id="cart-order-bump-container" class="hidden"></div>
+
+                <div id="cart-totals-box" class="bg-white border border-slate-200/90 rounded-2xl p-4 space-y-2 hidden">
+                    <div class="flex justify-between items-center text-xs text-muted">
+                        <span class="inline-flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                            <span>Tasa Oficial BCV:</span>
+                        </span>
+                        <span class="font-bold text-ink font-mono"><span id="cart-rate-label">--</span> Bs / $1 USD</span>
+                    </div>
+                    <div class="flex justify-between items-baseline pt-2 border-t border-slate-200/80">
+                        <span class="font-bold text-sm text-ink">Monto Exacto a Transferir:</span>
+                        <div class="text-right">
+                            <span id="cart-total-bs" class="text-2xl font-extrabold text-ink block">Bs. 0,00</span>
+                            <span id="cart-total-usd" class="text-xs font-bold text-muted">Equivalente a $0.00 USD</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="checkout-payment-section" class="space-y-5 hidden">
+                    <div>
+                        <h4 class="text-xs font-extrabold uppercase tracking-wider text-muted mb-2.5">2. Realiza tu Pago Móvil</h4>
+                        <div class="bg-white border border-slate-200/90 rounded-2xl p-4 space-y-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-xs font-extrabold uppercase text-ink">Datos Pago Móvil</span>
+                                <button type="button" onclick="copyAllPagoMovil()" class="btn-charcoal text-xs px-3.5 py-1.5 inline-flex items-center gap-1.5 cursor-pointer">
+                                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                    <span id="copy-all-pm-label">Copiar todos</span>
+                                </button>
+                            </div>
+                            <div class="bg-soft rounded-xl p-3 space-y-2 text-xs font-mono text-ink">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span>Banco: <strong id="pm-bank-display">Banco de Venezuela (0102)</strong></span>
+                                    <button type="button" onclick="copySingleValue('bank', this)" class="text-[11px] font-sans font-bold px-2.5 py-1 rounded-full bg-white border border-slate-200 cursor-pointer">Copiar</button>
+                                </div>
+                                <div class="flex items-center justify-between gap-2">
+                                    <span>Teléfono: <strong id="pm-phone-display">0424-2718484</strong></span>
+                                    <button type="button" onclick="copySingleValue('phone', this)" class="text-[11px] font-sans font-bold px-2.5 py-1 rounded-full bg-white border border-slate-200 cursor-pointer">Copiar</button>
+                                </div>
+                                <div class="flex items-center justify-between gap-2">
+                                    <span>Cédula: <strong id="pm-id-display">V-30943564</strong></span>
+                                    <button type="button" onclick="copySingleValue('id', this)" class="text-[11px] font-sans font-bold px-2.5 py-1 rounded-full bg-white border border-slate-200 cursor-pointer">Copiar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="direct-payment-form" onsubmit="submitDirectLandingReport(event)" class="space-y-3.5">
+                        <h4 class="text-xs font-extrabold uppercase tracking-wider text-muted">3. Adjunta tu Capture y Confirma</h4>
+
+                        <div>
+                            <label class="block text-xs font-bold text-ink mb-1">Nombre y Apellido *</label>
+                            <input type="text" id="cust-name" oninput="trackDraftContact()" required placeholder="Ej. Valentina Gómez" class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:border-ink">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-ink mb-1">Cédula de Identidad *</label>
+                                <div class="flex items-stretch rounded-xl border border-slate-200 bg-white overflow-hidden focus-within:border-ink">
+                                    <select id="cust-cedula-prefix" class="bg-soft px-2.5 text-xs font-extrabold text-ink border-r border-slate-200 focus:outline-none">
+                                        <option value="V-">V-</option>
+                                        <option value="E-">E-</option>
+                                    </select>
+                                    <input type="text" inputmode="numeric" id="cust-cedula" oninput="this.value=this.value.replace(/\D/g,''); trackDraftContact();" required minlength="6" maxlength="10" placeholder="25123456" class="w-full px-3 py-3 text-sm font-mono font-semibold focus:outline-none">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-ink mb-1">Teléfono WhatsApp *</label>
+                                <div class="flex items-stretch rounded-xl border border-slate-200 bg-white overflow-hidden focus-within:border-ink">
+                                    <select id="cust-phone-country" onchange="trackDraftContact()" class="bg-soft px-2.5 text-xs font-extrabold text-ink border-r border-slate-200 focus:outline-none">
+                                        <option value="+58" selected>+58 (VE)</option>
+                                        <option value="+57">+57 (CO)</option>
+                                        <option value="+1">+1 (US)</option>
+                                        <option value="+34">+34 (ES)</option>
+                                        <option value="+56">+56 (CL)</option>
+                                        <option value="+51">+51 (PE)</option>
+                                        <option value="+507">+507 (PA)</option>
+                                    </select>
+                                    <input type="tel" inputmode="numeric" id="cust-phone" oninput="this.value=this.value.replace(/\D/g,''); trackDraftContact();" required minlength="9" maxlength="12" placeholder="4121234567" class="w-full px-3 py-3 text-sm font-mono font-semibold focus:outline-none">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-ink mb-1">Correo Electrónico (opcional)</label>
+                                <input type="email" id="cust-email" placeholder="tucorreo@gmail.com" class="w-full px-3.5 py-3 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:border-ink">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-ink mb-1">Últimos 4-6 dígitos Referencia *</label>
+                                <input type="text" inputmode="numeric" id="cust-ref" oninput="this.value=this.value.replace(/\D/g,'')" required minlength="4" maxlength="12" placeholder="Ej: 482910" class="w-full px-3.5 py-3 rounded-xl border border-slate-200 bg-white text-sm font-mono font-bold focus:outline-none focus:border-ink">
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="block text-xs font-bold text-ink mb-1">Capture del Comprobante de Pago Móvil *</span>
+                            <label for="cust-capture-input" class="relative block w-full rounded-2xl border-2 border-dashed border-slate-300 hover:border-ink bg-white p-4 text-center cursor-pointer transition">
+                                <input type="file" id="cust-capture-input" accept="image/*" onchange="handleCaptureUpload(event)" class="sr-only">
+                                <div id="capture-empty-prompt" class="space-y-1.5 py-2">
+                                    <div class="w-11 h-11 rounded-full bg-soft text-ink mx-auto flex items-center justify-center">
+                                        <i data-lucide="image-plus" class="w-5 h-5"></i>
+                                    </div>
+                                    <p class="text-xs font-extrabold text-ink">Toca aquí para adjuntar la foto de tu capture</p>
+                                    <p class="text-[11px] text-muted">Galería o cámara (JPG, PNG, WEBP, capturas de teléfono)</p>
+                                </div>
+                                <div id="capture-preview-box" class="hidden space-y-2">
+                                    <img id="capture-preview-img" src="" alt="Vista previa del capture" class="max-h-48 mx-auto rounded-xl border border-slate-200 shadow-xs object-contain">
+                                    <span class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">
+                                        ✓ Capture listo — Toca si deseas cambiar la imagen
+                                    </span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <button type="submit" id="btn-submit-report" class="btn-charcoal w-full py-4 px-6 text-sm sm:text-base flex items-center justify-center gap-2 cursor-pointer">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            <span>Enviar Reporte de Pago</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MODAL: CONSULTAR MI PEDIDO -->
+    <div id="my-order-modal" class="fixed inset-0 z-[70] bg-ink/60 backdrop-blur-xs hidden items-center justify-center p-4">
+        <div class="bg-white rounded-[28px] max-w-lg w-full p-6 sm:p-7 space-y-5 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between">
+                <div>
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider bg-soft text-sage px-2.5 py-1 rounded-full">Consulta Instantánea</span>
+                    <h3 class="text-lg font-extrabold text-ink mt-1">Consultar Mi Pedido y Descargar PDFs</h3>
+                </div>
+                <button type="button" onclick="closeMyOrderModal()" class="p-2 rounded-full hover:bg-soft cursor-pointer"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+
+            <div class="flex gap-2 bg-soft p-1 rounded-full">
+                <button type="button" onclick="setLookupMode('cedula')" id="lookup-tab-cedula" class="flex-1 py-2 rounded-full text-xs font-bold bg-ink text-white cursor-pointer">Por Cédula</button>
+                <button type="button" onclick="setLookupMode('phone')" id="lookup-tab-phone" class="flex-1 py-2 rounded-full text-xs font-bold text-subink cursor-pointer">Por Teléfono WhatsApp</button>
+            </div>
+
+            <form onsubmit="runCustomerOrderLookup(event)" class="space-y-3">
+                <div id="lookup-cedula-box" class="flex items-stretch rounded-xl border border-slate-200 overflow-hidden">
+                    <select id="lookup-cedula-prefix" class="bg-soft px-3 text-xs font-extrabold text-ink border-r border-slate-200">
+                        <option value="V-">V-</option>
+                        <option value="E-">E-</option>
+                    </select>
+                    <input type="text" inputmode="numeric" id="lookup-cedula-input" oninput="this.value=this.value.replace(/\D/g,'')" placeholder="Ingresa tu número de cédula" class="w-full px-3.5 py-3 text-sm font-mono focus:outline-none">
+                </div>
+                <div id="lookup-phone-box" class="hidden flex items-stretch rounded-xl border border-slate-200 overflow-hidden">
+                    <span class="bg-soft px-3 flex items-center text-xs font-extrabold text-ink border-r border-slate-200">Tel</span>
+                    <input type="tel" inputmode="numeric" id="lookup-phone-input" oninput="this.value=this.value.replace(/\D/g,'')" placeholder="Ej: 4121234567" class="w-full px-3.5 py-3 text-sm font-mono focus:outline-none">
+                </div>
+                <button type="submit" class="btn-charcoal w-full py-3.5 text-xs sm:text-sm cursor-pointer">Buscar Mi Pedido</button>
+            </form>
+
+            <div id="order-lookup-results" class="space-y-3"></div>
+        </div>
+    </div>
+
+    <!-- MODAL: LOGIN ADMIN -->
+    <div id="admin-login-modal" class="fixed inset-0 z-[80] bg-ink/65 backdrop-blur-xs hidden items-center justify-center p-4">
+        <div class="bg-white rounded-[28px] max-w-sm w-full p-6 space-y-4 shadow-2xl">
+            <div class="flex items-center justify-between">
+                <h3 class="text-base font-extrabold text-ink">Acceso Administrador</h3>
+                <button type="button" onclick="closeAdminModal()" class="p-1.5 rounded-full hover:bg-soft cursor-pointer"><i data-lucide="x" class="w-4 h-4"></i></button>
+            </div>
+            <form onsubmit="submitAdminLogin(event)" class="space-y-3">
+                <div>
+                    <label class="block text-xs font-bold text-ink mb-1">Usuario</label>
+                    <input type="text" id="admin-user-input" value="Admin" readonly required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-soft text-subink font-bold text-sm cursor-not-allowed">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-ink mb-1">Contraseña</label>
+                    <input type="password" id="admin-pass-input" placeholder="••••••••" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm">
+                </div>
+                <button type="submit" class="btn-charcoal w-full py-3 text-xs sm:text-sm cursor-pointer">Entrar al Panel</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: VISOR LIGHTBOX DE CAPTURE -->
+    <div id="capture-lightbox-modal" class="fixed inset-0 z-[90] bg-black/80 backdrop-blur-xs hidden items-center justify-center p-4">
+        <div class="bg-white rounded-[28px] max-w-lg w-full p-5 space-y-4 shadow-2xl">
+            <div class="flex items-center justify-between">
+                <h4 id="lightbox-title" class="text-sm font-extrabold text-ink">Comprobante de Pago Móvil</h4>
+                <button type="button" onclick="closeCaptureLightbox()" class="p-1.5 rounded-full hover:bg-soft cursor-pointer"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div class="bg-soft rounded-2xl p-2 flex items-center justify-center max-h-[62vh] overflow-auto">
+                <img id="lightbox-img" src="" alt="Capture" class="max-h-[58vh] rounded-xl object-contain">
+            </div>
+            <div class="flex gap-2 justify-end">
+                <button type="button" onclick="confirmFromLightbox('Rechazado')" class="px-4 py-2.5 rounded-full bg-red-50 text-red-700 font-bold text-xs cursor-pointer">Rechazar</button>
+                <button type="button" onclick="confirmFromLightbox('Confirmado')" class="btn-charcoal px-5 py-2.5 text-xs cursor-pointer">Confirmar Pago y Habilitar PDFs</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    (function () {
+        const STORAGE_KEY = 'cocina_practica_state_v7';
+        const MAKE_DEFAULT_URL = 'https://hook.us2.make.com/wye11utd0uupfnroj7les32gp5ef7v1k';
+        const ADMIN_DEFAULT_EMAIL = 'leonelaazuaje290603@gmail.com';
+
+        const DEFAULT_STATE = {
+            exchangeRate: 939.76,
+            autoSyncBcv: true,
+            bcvUpdatedAt: '',
+            bcvSource: 'BCV Oficial',
+            timerMinutes: 15,
+            settings: {
+                bannerText: 'Oferta especial por tiempo limitado',
+                heroBold: 'Desinflámate comiendo rico,',
+                heroLight: 'sin dietas eternas',
+                heroSubtitle: 'Soluciones prácticas en PDF para cocinar en minutos y sentirte ligera, con energía y cuidar tu cuerpo.',
+                pmBank: 'Banco de Venezuela (0102)',
+                pmPhone: '0424-2718484',
+                pmId: 'V-30943564',
+                whatsappNumber: '584242718484',
+                adminEmail: ADMIN_DEFAULT_EMAIL,
+                emailWebhookUrl: MAKE_DEFAULT_URL
+            },
+            products: [
+                {
+                    id: 'metodo-21',
+                    type: 'star',
+                    title: 'Método de 21 Días',
+                    subtitle: '58 Comidas Prácticas + Mini-guía Gratis',
+                    priceUsd: 7,
+                    badge: 'Estrella',
+                    includesGift: true,
+                    img: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80',
+                    pdfUrl: 'https://drive.google.com/'
+                },
+                {
+                    id: 'combo-esencial',
+                    type: 'combo',
+                    title: 'Combo Desinflamatorio',
+                    subtitle: 'Método 21 Días + Guía de Diciembre + Snacks + Regalo',
+                    priceUsd: 12,
+                    oldPriceUsd: 18,
+                    badge: 'Ahorro',
+                    popular: false,
+                    includesGift: true,
+                    includedIds: ['metodo-21', 'guia-diciembre', 'guia-snacks'],
+                    img: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=80'
+                },
+                {
+                    id: 'combo-completo',
+                    type: 'combo',
+                    title: 'Combo Biblioteca Completa',
+                    subtitle: 'Todas las 5 Guías PDF + Mini-guía de Desayunos Gratis',
+                    priceUsd: 15,
+                    oldPriceUsd: 26,
+                    badge: 'Más Popular',
+                    popular: true,
+                    includesGift: true,
+                    includedIds: ['metodo-21', 'guia-diciembre', 'guia-snacks', 'guia-cenas', 'guia-jugos'],
+                    img: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80'
+                },
+                {
+                    id: 'combo-rapido',
+                    type: 'combo',
+                    title: 'Combo Cocina Express',
+                    subtitle: 'Método 21 Días + Cenas en 15 min + Jugos + Regalo',
+                    priceUsd: 11,
+                    oldPriceUsd: 16,
+                    badge: 'Práctico',
+                    popular: false,
+                    includesGift: true,
+                    includedIds: ['metodo-21', 'guia-cenas', 'guia-jugos'],
+                    img: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80'
+                },
+                {
+                    id: 'guia-diciembre',
+                    type: 'guide',
+                    title: 'Guía Sobrevive Diciembre',
+                    subtitle: 'Disfruta las fiestas sin inflamarte ni subir de peso',
+                    priceUsd: 6,
+                    badge: 'Temporada',
+                    img: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80',
+                    pdfUrl: 'https://drive.google.com/'
+                },
+                {
+                    id: 'guia-snacks',
+                    type: 'guide',
+                    title: 'Snacks & Postres Ligeros',
+                    subtitle: '35 meriendas rápidas sin azúcar refinada',
+                    priceUsd: 5,
+                    badge: 'PDF',
+                    img: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80',
+                    pdfUrl: 'https://drive.google.com/'
+                },
+                {
+                    id: 'guia-cenas',
+                    type: 'guide',
+                    title: 'Cenas en 15 Minutos',
+                    subtitle: '30 cenas ligeras para descansar sin pesadez',
+                    priceUsd: 5,
+                    badge: 'PDF',
+                    img: 'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80',
+                    pdfUrl: 'https://drive.google.com/'
+                },
+                {
+                    id: 'guia-jugos',
+                    type: 'guide',
+                    title: 'Jugos & Infusiones Verdes',
+                    subtitle: '28 bebidas naturales para tu rutina diaria',
+                    priceUsd: 4,
+                    badge: 'PDF',
+                    img: 'https://images.unsplash.com/photo-1610970881699-44a5587cabec?auto=format&fit=crop&w=600&q=80',
+                    pdfUrl: 'https://drive.google.com/'
+                }
+            ],
+            giftPdfUrl: 'https://drive.google.com/',
+            orders: [],
+            draftContacts: []
+        };
+
+        const REVIEWS = [
+            { name: 'Mariana R.', city: 'Caracas', text: 'En la primera semana bajé muchísimo la hinchazón y cocino en 15 minutos.' },
+            { name: 'Camila V.', city: 'Valencia', text: 'Todos los ingredientes se consiguen facilísimo en el mercado. Amo la mini-guía de desayunos.' },
+            { name: 'Sofía M.', city: 'Maracaibo', text: 'Compré el Combo Biblioteca Completa y el proceso de Pago Móvil fue súper rápido.' },
+            { name: 'Daniela P.', city: 'Barquisimeto', text: 'La guía de diciembre me salvó en las cenas familiares, cero pesadez.' },
+            { name: 'Andreína L.', city: 'Lechería', text: 'Por fin como rico sin sentir que estoy a dieta estricta.' }
+        ];
+
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return structuredClone(DEFAULT_STATE);
+                const parsed = JSON.parse(raw);
+                const merged = {
+                    ...structuredClone(DEFAULT_STATE),
+                    ...parsed,
+                    settings: { ...DEFAULT_STATE.settings, ...(parsed.settings || {}) }
+                };
+                if (typeof merged.autoSyncBcv !== 'boolean') merged.autoSyncBcv = true;
+                if (!merged.settings.emailWebhookUrl) merged.settings.emailWebhookUrl = MAKE_DEFAULT_URL;
+                if (!merged.settings.adminEmail) merged.settings.adminEmail = ADMIN_DEFAULT_EMAIL;
+                return merged;
+            } catch (e) {
+                return structuredClone(DEFAULT_STATE);
+            }
+        }
+
+        let appState = loadState();
+        let cart = [];
+        let heroCategory = 'star';
+        let ordersFilter = 'Todos';
+        let remarketingSegment = 'pending';
+        let lookupMode = 'cedula';
+        let currentUploadedCaptureDataUrl = '';
+        let currentUploadedCaptureBlob = null;
+        let currentUploadedCaptureName = '';
+        let activeLightboxOrderId = null;
+        let timerSecondsLeft = (appState.timerMinutes || 15) * 60;
+        let combosHourSecondsLeft = 3600;
+        let timerInterval = null;
+        let combosHourInterval = null;
+        let lastSubmitTimestamp = 0;
+        let secretLogoTapCount = 0;
+        let secretLogoTapTimer = null;
+
+        // Acceso oculto al Panel Admin (5 toques rápidos al logo)
+        window.handleSecretLogoTap = function (event) {
+            if (event) event.preventDefault();
+            secretLogoTapCount++;
+            clearTimeout(secretLogoTapTimer);
+            if (secretLogoTapCount >= 5) {
+                secretLogoTapCount = 0;
+                openAdminModal();
+                return;
+            }
+            secretLogoTapTimer = setTimeout(() => {
+                secretLogoTapCount = 0;
+            }, 2500);
+        };
+
+        // Atajo de teclado oculto en computadora: Ctrl + Shift + A
+        document.addEventListener('keydown', function (e) {
+            if (e.ctrlKey && e.shiftKey && (e.key === 'A' || e.key === 'a')) {
+                e.preventDefault();
+                openAdminModal();
+            }
+        });
+
+        function persistState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+            } catch (e) {
+                showToast('Memoria local llena: limpia pedidos antiguos si es necesario.', 'warn');
+            }
+        }
+
+        function formatBs(usd) {
+            const val = Number(usd || 0) * Number(appState.exchangeRate || 939.76);
+            return 'Bs. ' + val.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        }
+
+        function escapeHtml(str) {
+            return String(str || '').replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+        }
+
+        function showToast(msg, type = 'ok') {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+            const el = document.createElement('div');
+            const colors = type === 'err' ? 'bg-red-600 text-white' : type === 'warn' ? 'bg-amber-500 text-ink' : 'bg-ink text-white';
+            el.className = `${colors} px-4 py-3 rounded-2xl shadow-xl text-xs font-bold pointer-events-auto transition-all`;
+            el.textContent = msg;
+            container.appendChild(el);
+            setTimeout(() => { el.style.opacity = '0'; setTimeout(() => el.remove(), 300); }, 3600);
+        }
+
+        function renderIcons() {
+            if (window.lucide && typeof window.lucide.createIcons === 'function') {
+                window.lucide.createIcons();
+            }
+        }
+
+        // --- SINCRONIZACIÓN AUTOMÁTICA TASA OFICIAL BCV ($) ---
+        async function fetchOfficialBcvRate() {
+            try {
+                const res = await fetch('https://ve.dolarapi.com/v1/dolares/oficial', { cache: 'no-store' });
+                if (res.ok) {
+                    const data = await res.json();
+                    const rate = Number(data.promedio || data.venta || data.compra);
+                    if (Number.isFinite(rate) && rate > 0) {
+                        const dateStr = data.fechaActualizacion
+                            ? new Date(data.fechaActualizacion).toLocaleDateString('es-VE')
+                            : new Date().toLocaleDateString('es-VE');
+                        return { rate: Number(rate.toFixed(2)), date: dateStr, source: 'BCV Oficial (DolarApi)' };
+                    }
+                }
+            } catch (_) {}
+
+            try {
+                const res2 = await fetch('https://tasadelbcv.com/api/v1/rate.json', { cache: 'no-store' });
+                if (res2.ok) {
+                    const data2 = await res2.json();
+                    const rate2 = Number(data2.USD);
+                    if (Number.isFinite(rate2) && rate2 > 0) {
+                        return {
+                            rate: Number(rate2.toFixed(2)),
+                            date: data2.effective_date || new Date().toLocaleDateString('es-VE'),
+                            source: 'BCV Oficial (TasadelBCV)'
+                        };
+                    }
+                }
+            } catch (_) {}
+
+            return null;
+        }
+
+        function updateAdminBcvStatusText() {
+            const st = document.getElementById('admin-bcv-status');
+            const chk = document.getElementById('admin-auto-bcv');
+            const inp = document.getElementById('admin-input-rate');
+            if (chk) chk.checked = Boolean(appState.autoSyncBcv);
+            if (inp) inp.value = Number(appState.exchangeRate).toFixed(2);
+            if (!st) return;
+            if (appState.autoSyncBcv) {
+                st.innerHTML = `<strong>Activo:</strong> ${Number(appState.exchangeRate).toFixed(2)} Bs/$ • Fuente: ${escapeHtml(appState.bcvSource || 'BCV Oficial')}${appState.bcvUpdatedAt ? ` (${escapeHtml(appState.bcvUpdatedAt)})` : ''}`;
+            } else {
+                st.innerHTML = `<strong>Modo Manual:</strong> Usando tasa fija de ${Number(appState.exchangeRate).toFixed(2)} Bs/$. Activa la casilla para sincronizar con el BCV.`;
+            }
+        }
+
+        window.syncBcvRateNow = async function (notifyUser = false) {
+            const st = document.getElementById('admin-bcv-status');
+            if (st && notifyUser) st.textContent = 'Consultando tasa oficial del BCV...';
+            const result = await fetchOfficialBcvRate();
+            if (result && result.rate > 0) {
+                appState.exchangeRate = result.rate;
+                appState.bcvUpdatedAt = result.date;
+                appState.bcvSource = result.source;
+                persistState();
+                refreshAllLandingViews();
+                if (!document.getElementById('admin-view').classList.contains('hidden')) {
+                    refreshAdminKPIs();
+                }
+                updateAdminBcvStatusText();
+                if (notifyUser) showToast(`Tasa oficial BCV actualizada: ${result.rate.toFixed(2)} Bs/$`);
+            } else {
+                updateAdminBcvStatusText();
+                if (notifyUser) showToast('No se pudo conectar con el servidor BCV. Se mantiene la última tasa guardada.', 'warn');
+            }
+        };
+
+        window.toggleAutoBcv = function (enabled) {
+            appState.autoSyncBcv = Boolean(enabled);
+            persistState();
+            updateAdminBcvStatusText();
+            if (appState.autoSyncBcv) {
+                syncBcvRateNow(true);
+            } else {
+                showToast('Sincronización automática BCV desactivada (modo manual).');
+            }
+        };
+
+        // --- VIEWPORT ---
+        window.setViewportMode = function (mode) {
+            document.body.classList.toggle('mobile-preview-mode', mode === 'mobile');
+            const btnD = document.getElementById('btn-view-desktop');
+            const btnM = document.getElementById('btn-view-mobile');
+            if (btnD && btnM) {
+                if (mode === 'mobile') {
+                    btnM.className = 'px-3 py-1 rounded-full bg-white text-ink font-semibold transition cursor-pointer';
+                    btnD.className = 'px-3 py-1 rounded-full text-white/80 hover:text-white font-medium transition cursor-pointer';
+                } else {
+                    btnD.className = 'px-3 py-1 rounded-full bg-white text-ink font-semibold transition cursor-pointer';
+                    btnM.className = 'px-3 py-1 rounded-full text-white/80 hover:text-white font-medium transition cursor-pointer';
+                }
+            }
+        };
+
+        // --- TIMERS ---
+        function startCountdown() {
+            if (timerInterval) clearInterval(timerInterval);
+            timerInterval = setInterval(() => {
+                if (timerSecondsLeft > 0) timerSecondsLeft--;
+                else timerSecondsLeft = (appState.timerMinutes || 15) * 60;
+                const m = String(Math.floor(timerSecondsLeft / 60)).padStart(2, '0');
+                const s = String(timerSecondsLeft % 60).padStart(2, '0');
+                const el = document.getElementById('countdown-display');
+                if (el) el.textContent = `${m}:${s}`;
+            }, 1000);
+
+            if (combosHourInterval) clearInterval(combosHourInterval);
+            combosHourInterval = setInterval(() => {
+                if (combosHourSecondsLeft > 0) combosHourSecondsLeft--;
+                else combosHourSecondsLeft = 3600;
+                const h = String(Math.floor(combosHourSecondsLeft / 3600)).padStart(2, '0');
+                const m = String(Math.floor((combosHourSecondsLeft % 3600) / 60)).padStart(2, '0');
+                const s = String(combosHourSecondsLeft % 60).padStart(2, '0');
+                const eh = document.getElementById('combos-cd-h');
+                const em = document.getElementById('combos-cd-m');
+                const es = document.getElementById('combos-cd-s');
+                if (eh) eh.textContent = h;
+                if (em) em.textContent = m;
+                if (es) es.textContent = s;
+            }, 1000);
+        }
+
+        // --- PUBLIC RENDERS ---
+        function applyPublicTexts() {
+            const s = appState.settings;
+            const rateFormatted = Number(appState.exchangeRate).toFixed(2);
+            const map = {
+                'top-banner-text': s.bannerText,
+                'hero-title-bold': s.heroBold,
+                'hero-title-light': s.heroLight,
+                'hero-subtitle': s.heroSubtitle,
+                'header-rate-display': rateFormatted,
+                'hero-bcv-rate-inline': rateFormatted,
+                'cart-rate-label': rateFormatted,
+                'pm-bank-display': s.pmBank,
+                'pm-phone-display': s.pmPhone,
+                'pm-id-display': s.pmId
+            };
+            Object.entries(map).forEach(([id, val]) => {
+                const el = document.getElementById(id);
+                if (el) el.textContent = val;
+            });
+
+            const star = appState.products.find(p => p.id === 'metodo-21');
+            const dec = appState.products.find(p => p.id === 'guia-diciembre');
+            if (star) {
+                const el1 = document.getElementById('hero-star-price');
+                const el2 = document.getElementById('star-price-usd');
+                const el3 = document.getElementById('star-price-bs');
+                if (el1) el1.textContent = star.priceUsd;
+                if (el2) el2.textContent = Number(star.priceUsd).toFixed(2);
+                if (el3) el3.textContent = formatBs(star.priceUsd);
+            }
+            if (dec) {
+                const el = document.getElementById('hero-dec-price');
+                if (el) el.textContent = dec.priceUsd;
+            }
+            const waBtn = document.getElementById('floating-whatsapp-btn');
+            if (waBtn) {
+                const phone = String(s.whatsappNumber || '584242718484').replace(/\D/g, '');
+                waBtn.href = `https://wa.me/${phone}?text=${encodeURIComponent('Hola, tengo una consulta sobre las guías de cocina práctica en PDF')}`;
+            }
+        }
+
+        window.setHeroCategory = function (cat) {
+            heroCategory = cat;
+            ['star', 'combos', 'guides'].forEach(c => {
+                const btn = document.getElementById(`hero-cat-${c}`);
+                if (!btn) return;
+                btn.className = c === cat
+                    ? 'hero-cat-btn flex-1 sm:flex-initial px-4 py-2 rounded-full bg-ink text-white font-bold text-xs transition cursor-pointer whitespace-nowrap'
+                    : 'hero-cat-btn flex-1 sm:flex-initial px-4 py-2 rounded-full text-subink hover:bg-soft font-semibold text-xs transition cursor-pointer whitespace-nowrap';
+            });
+            renderHeroCards();
+        };
+
+        function renderHeroCards() {
+            const grid = document.getElementById('hero-cards-grid');
+            if (!grid) return;
+            let list = [];
+            if (heroCategory === 'star') list = appState.products.filter(p => p.id === 'metodo-21' || p.id === 'combo-completo').slice(0, 2);
+            else if (heroCategory === 'combos') list = appState.products.filter(p => p.type === 'combo').slice(0, 2);
+            else list = appState.products.filter(p => p.type === 'guide').slice(0, 2);
+
+            grid.innerHTML = list.map(p => `
+                <div class="luminous-card rounded-[26px] px-4 pb-4 pt-14 relative flex flex-col justify-between text-center">
+                    <div class="w-24 h-24 rounded-full p-1.5 bg-white plate-shadow absolute -top-11 left-1/2 -translate-x-1/2">
+                        <img src="${p.img}" alt="${escapeHtml(p.title)}" class="w-full h-full object-cover rounded-full">
+                    </div>
+                    <div class="space-y-1">
+                        <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-soft text-sage">${escapeHtml(p.badge || 'PDF')}</span>
+                        <h3 class="font-extrabold text-sm text-ink leading-tight">${escapeHtml(p.title)}</h3>
+                        <p class="text-[11px] text-muted line-clamp-2">${escapeHtml(p.subtitle)}</p>
+                    </div>
+                    <div class="pt-3 mt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                        <div class="text-left">
+                            <span class="block text-base font-extrabold text-ink">$${Number(p.priceUsd).toFixed(2)}</span>
+                            <span class="block text-[10px] font-bold text-sage">${formatBs(p.priceUsd)}</span>
+                        </div>
+                        <button type="button" onclick="addToCart('${p.id}')" class="w-9 h-9 rounded-full bg-ink hover:bg-inkHover text-white flex items-center justify-center cursor-pointer" aria-label="Agregar">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+            renderIcons();
+        }
+
+        function renderReviews() {
+            const track = document.getElementById('reviews-track');
+            if (!track) return;
+            const items = [...REVIEWS, ...REVIEWS];
+            track.innerHTML = items.map(r => `
+                <div class="bg-white/90 backdrop-blur-md rounded-2xl px-4 py-3 border border-white/80 shadow-xs w-72 shrink-0">
+                    <div class="flex items-center justify-between text-xs mb-1">
+                        <strong class="text-ink">${escapeHtml(r.name)}</strong>
+                        <span class="text-amber-500">★★★★★</span>
+                    </div>
+                    <p class="text-xs text-muted leading-snug">"${escapeHtml(r.text)}"</p>
+                    <span class="text-[10px] font-bold text-sage block mt-1">${escapeHtml(r.city)} • Compra verificada</span>
+                </div>
+            `).join('');
+        }
+
+        function renderCombos() {
+            const grid = document.getElementById('combos-grid');
+            if (!grid) return;
+            const combos = appState.products.filter(p => p.type === 'combo');
+            grid.innerHTML = combos.map(c => `
+                <div class="${c.popular ? 'popular-combo-card ring-2 ring-ink' : 'luminous-card'} rounded-[28px] px-6 pb-6 pt-16 relative flex flex-col justify-between">
+                    <div class="w-28 h-28 rounded-full p-2 bg-white plate-shadow absolute -top-14 left-1/2 -translate-x-1/2">
+                        <img src="${c.img}" alt="${escapeHtml(c.title)}" class="w-full h-full object-cover rounded-full">
+                    </div>
+                    <div class="space-y-3 text-center">
+                        <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full ${c.popular ? 'bg-ink text-white' : 'bg-soft text-sage'}">${escapeHtml(c.badge || 'Combo')}</span>
+                        <h3 class="text-xl font-extrabold text-ink">${escapeHtml(c.title)}</h3>
+                        <p class="text-xs text-muted leading-relaxed">${escapeHtml(c.subtitle)}</p>
+                        <div class="pt-1">
+                            ${c.oldPriceUsd ? `<span class="text-xs line-through text-muted mr-1.5">$${Number(c.oldPriceUsd).toFixed(2)}</span>` : ''}
+                            <span class="text-3xl font-extrabold text-ink">$${Number(c.priceUsd).toFixed(2)}</span>
+                            <span class="block text-xs font-bold text-sage mt-0.5">${formatBs(c.priceUsd)}</span>
+                        </div>
+                    </div>
+                    <div class="pt-5 mt-5 border-t border-slate-200/70 space-y-2">
+                        <button type="button" onclick="buyNowById('${c.id}')" class="btn-charcoal w-full py-3.5 text-xs sm:text-sm cursor-pointer">Comprar Combo Ahora</button>
+                        <button type="button" onclick="addToCart('${c.id}')" class="btn-soft w-full py-2.5 border border-slate-200 text-xs cursor-pointer">Agregar al carrito</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderGuides() {
+            const grid = document.getElementById('products-grid');
+            if (!grid) return;
+            const guides = appState.products.filter(p => p.type === 'guide');
+            grid.innerHTML = guides.map(g => `
+                <div id="card-${g.id}" class="luminous-card rounded-[26px] px-5 pb-5 pt-14 relative flex flex-col justify-between transition-all">
+                    <div class="w-24 h-24 rounded-full p-1.5 bg-white plate-shadow absolute -top-12 left-1/2 -translate-x-1/2">
+                        <img src="${g.img}" alt="${escapeHtml(g.title)}" class="w-full h-full object-cover rounded-full">
+                    </div>
+                    <div class="space-y-2 text-center">
+                        <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-soft text-sage">${escapeHtml(g.badge || 'PDF')}</span>
+                        <h3 class="font-extrabold text-base text-ink">${escapeHtml(g.title)}</h3>
+                        <p class="text-xs text-muted">${escapeHtml(g.subtitle)}</p>
+                    </div>
+                    <div class="pt-4 mt-4 border-t border-slate-100 space-y-2.5">
+                        <div class="flex items-baseline justify-between">
+                            <span class="text-xl font-extrabold text-ink">$${Number(g.priceUsd).toFixed(2)}</span>
+                            <span class="text-xs font-bold text-sage">${formatBs(g.priceUsd)}</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button type="button" onclick="buyNowById('${g.id}')" class="btn-charcoal flex-1 py-2.5 text-xs cursor-pointer">Comprar</button>
+                            <button type="button" onclick="addToCart('${g.id}')" class="btn-soft px-3.5 py-2.5 border border-slate-200 text-xs cursor-pointer">+</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        window.goToDecemberGuide = function () {
+            const el = document.getElementById('card-guia-diciembre');
+            if (el) {
+                el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                el.classList.add('ring-4', 'ring-lime-300');
+                setTimeout(() => el.classList.remove('ring-4', 'ring-lime-300'), 2200);
+            }
+            addToCart('guia-diciembre');
+        };
+
+        // --- CARRITO ---
+        window.addToCart = function (productId) {
+            const prod = appState.products.find(p => p.id === productId);
+            if (!prod) return;
+            const existing = cart.find(i => i.id === productId);
+            if (existing) existing.qty++;
+            else cart.push({ id: prod.id, title: prod.title, priceUsd: Number(prod.priceUsd), qty: 1, includesGift: !!prod.includesGift });
+            renderCartUI();
+            showToast(`Agregado: ${prod.title}`);
+        };
+
+        window.buyNowById = function (productId) {
+            if (!cart.find(i => i.id === productId)) addToCart(productId);
+            toggleCart(true);
+        };
+
+        window.updateCartQty = function (productId, delta) {
+            const idx = cart.findIndex(i => i.id === productId);
+            if (idx === -1) return;
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) cart.splice(idx, 1);
+            renderCartUI();
+        };
+
+        window.toggleOrderBump = function () {
+            const bumpId = 'guia-diciembre';
+            const exists = cart.find(i => i.id === bumpId);
+            if (exists) {
+                cart = cart.filter(i => i.id !== bumpId);
+                showToast('Guía de Diciembre retirada del carrito.');
+            } else {
+                const prod = appState.products.find(p => p.id === bumpId);
+                cart.push({ id: bumpId, title: `${prod ? prod.title : 'Guía Sobrevive Diciembre'} (Oferta Carrito)`, priceUsd: 4, qty: 1, isBump: true });
+                showToast('¡Añadida Guía de Diciembre por solo $4!');
+            }
+            renderCartUI();
+        };
+
+        function getCartTotalUsd() {
+            return cart.reduce((acc, i) => acc + (Number(i.priceUsd) * i.qty), 0);
+        }
+
+        function renderCartUI() {
+            const count = cart.reduce((a, b) => a + b.qty, 0);
+            const b1 = document.getElementById('cart-count-badge');
+            const b2 = document.getElementById('mobile-nav-cart-count');
+            if (b1) b1.textContent = count;
+            if (b2) b2.textContent = count;
+
+            const container = document.getElementById('cart-items-container');
+            const totalsBox = document.getElementById('cart-totals-box');
+            const paySec = document.getElementById('checkout-payment-section');
+            const bumpBox = document.getElementById('cart-order-bump-container');
+            if (!container) return;
+
+            if (cart.length === 0) {
+                container.innerHTML = `<div class="bg-white rounded-2xl p-6 text-center border border-slate-200/80 space-y-2">
+                    <p class="text-sm font-bold text-ink">Tu carrito está vacío</p>
+                    <p class="text-xs text-muted">Agrega el Método de 21 Días o un Combo Especial para comenzar.</p>
+                </div>`;
+                if (totalsBox) totalsBox.classList.add('hidden');
+                if (paySec) paySec.classList.add('hidden');
+                if (bumpBox) bumpBox.classList.add('hidden');
+                return;
+            }
+
+            const hasGift = cart.some(i => i.includesGift);
+            container.innerHTML = cart.map(item => `
+                <div class="bg-white rounded-2xl p-3.5 border border-slate-200/80 flex items-center justify-between gap-3">
+                    <div class="min-w-0">
+                        <p class="text-xs sm:text-sm font-extrabold text-ink truncate">${escapeHtml(item.title)}</p>
+                        <p class="text-xs text-sage font-bold">$${(item.priceUsd * item.qty).toFixed(2)} • ${formatBs(item.priceUsd * item.qty)}</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" onclick="updateCartQty('${item.id}', -1)" class="w-7 h-7 rounded-full bg-soft hover:bg-softHover text-ink font-bold text-xs cursor-pointer">-</button>
+                        <span class="text-xs font-extrabold w-5 text-center">${item.qty}</span>
+                        <button type="button" onclick="updateCartQty('${item.id}', 1)" class="w-7 h-7 rounded-full bg-soft hover:bg-softHover text-ink font-bold text-xs cursor-pointer">+</button>
+                    </div>
+                </div>
+            `).join('') + (hasGift ? `<div class="bg-emerald-50 border border-emerald-200 rounded-2xl px-3.5 py-2.5 text-xs font-bold text-emerald-800">🎁 Incluye GRATIS: Mini-guía de Desayunos Prácticos</div>` : '');
+
+            const hasComplete = cart.some(i => i.id === 'combo-completo' || i.id === 'combo-esencial');
+            const hasBump = cart.some(i => i.id === 'guia-diciembre');
+            if (bumpBox) {
+                if (!hasComplete) {
+                    bumpBox.classList.remove('hidden');
+                    bumpBox.innerHTML = `
+                        <div class="bg-amber-50 border-2 border-dashed border-amber-300 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                            <div class="space-y-0.5">
+                                <span class="text-[10px] font-extrabold uppercase text-amber-800">Oferta única en tu carrito</span>
+                                <p class="text-xs font-extrabold text-ink">Añade "Sobrevive Diciembre" por solo $4 (antes $6)</p>
+                            </div>
+                            <button type="button" onclick="toggleOrderBump()" class="px-3.5 py-2 rounded-full ${hasBump ? 'bg-emerald-700 text-white' : 'bg-ink text-white'} text-xs font-bold shrink-0 cursor-pointer">
+                                ${hasBump ? '✓ Añadida' : '+ Agregar $4'}
+                            </button>
+                        </div>
+                    `;
+                } else {
+                    bumpBox.classList.add('hidden');
+                }
+            }
+
+            const totalUsd = getCartTotalUsd();
+            const elBs = document.getElementById('cart-total-bs');
+            const elUsd = document.getElementById('cart-total-usd');
+            if (elBs) elBs.textContent = formatBs(totalUsd);
+            if (elUsd) elUsd.textContent = `Equivalente a $${totalUsd.toFixed(2)} USD`;
+            if (totalsBox) totalsBox.classList.remove('hidden');
+            if (paySec) paySec.classList.remove('hidden');
+        }
+
+        window.toggleCart = function (open) {
+            const overlay = document.getElementById('cart-overlay');
+            const drawer = document.getElementById('cart-drawer');
+            if (!overlay || !drawer) return;
+            if (open) {
+                overlay.classList.remove('hidden');
+                drawer.classList.remove('translate-y-full', 'sm:translate-x-full');
+                document.getElementById('order-receipt-screen').classList.add('hidden');
+                document.getElementById('checkout-active-flow').classList.remove('hidden');
+                renderCartUI();
+                renderIcons();
+            } else {
+                overlay.classList.add('hidden');
+                drawer.classList.add('translate-y-full', 'sm:translate-x-full');
+            }
+        };
+        window.handleCloseCart = function () { toggleCart(false); };
+
+        // --- COPIAR PAGO MÓVIL ---
+        function copyText(text, okMsg) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(() => showToast(okMsg)).catch(() => fallbackCopy(text, okMsg));
+            } else {
+                fallbackCopy(text, okMsg);
+            }
+        }
+        function fallbackCopy(text, okMsg) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            ta.remove();
+            showToast(okMsg);
+        }
+
+        window.copyAllPagoMovil = function () {
+            const s = appState.settings;
+            const totalBs = formatBs(getCartTotalUsd());
+            copyText(`Pago Móvil\nBanco: ${s.pmBank}\nTeléfono: ${s.pmPhone}\nCédula: ${s.pmId}\nMonto: ${totalBs}`, 'Datos de Pago Móvil copiados');
+        };
+        window.copySingleValue = function (field, btn) {
+            const s = appState.settings;
+            const val = field === 'bank' ? s.pmBank : field === 'phone' ? s.pmPhone : s.pmId;
+            copyText(val, 'Copiado al portapapeles');
+            if (btn) {
+                const orig = btn.textContent;
+                btn.textContent = '✓';
+                setTimeout(() => { btn.textContent = orig; }, 1200);
+            }
+        };
+
+        // --- BORRADOR CONTACTO ---
+        window.trackDraftContact = function () {
+            const name = (document.getElementById('cust-name')?.value || '').trim();
+            const phone = (document.getElementById('cust-phone')?.value || '').trim();
+            const country = document.getElementById('cust-phone-country')?.value || '+58';
+            if (name.length < 3 || phone.length < 9) return;
+            const fullPhone = `${country} ${phone}`;
+            const idx = appState.draftContacts.findIndex(d => d.phone === fullPhone);
+            const item = { name, phone: fullPhone, date: new Date().toLocaleString('es-VE') };
+            if (idx >= 0) appState.draftContacts[idx] = item;
+            else appState.draftContacts.unshift(item);
+            persistState();
+        };
+
+        // --- CARGA Y COMPRESIÓN DE CAPTURE ---
+        function dataUrlToBlob(dataUrl) {
+            const parts = dataUrl.split(',');
+            const mime = (parts[0].match(/:(.*?);/) || [])[1] || 'image/jpeg';
+            const bin = atob(parts[1] || '');
+            const arr = new Uint8Array(bin.length);
+            for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+            return new Blob([arr], { type: mime });
+        }
+
+        function compressImageFile(file) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onerror = () => reject(new Error('No se pudo leer la imagen'));
+                reader.onload = () => {
+                    const img = new Image();
+                    img.onerror = () => resolve({ dataUrl: reader.result, blob: file });
+                    img.onload = () => {
+                        const maxW = 900;
+                        const scale = img.width > maxW ? (maxW / img.width) : 1;
+                        const canvas = document.createElement('canvas');
+                        canvas.width = Math.max(1, Math.round(img.width * scale));
+                        canvas.height = Math.max(1, Math.round(img.height * scale));
+                        const ctx = canvas.getContext('2d');
+                        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                        const dataUrl = canvas.toDataURL('image/jpeg', 0.72);
+                        resolve({ dataUrl, blob: dataUrlToBlob(dataUrl) });
+                    };
+                    img.src = reader.result;
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        window.handleCaptureUpload = async function (event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            try {
+                const { dataUrl, blob } = await compressImageFile(file);
+                currentUploadedCaptureDataUrl = dataUrl;
+                currentUploadedCaptureBlob = blob;
+                currentUploadedCaptureName = (file.name || 'capture.jpg').replace(/\.[^.]+$/, '') + '.jpg';
+                const imgEl = document.getElementById('capture-preview-img');
+                if (imgEl) imgEl.src = dataUrl;
+                document.getElementById('capture-empty-prompt')?.classList.add('hidden');
+                document.getElementById('capture-preview-box')?.classList.remove('hidden');
+                showToast('Capture adjuntado correctamente');
+            } catch (e) {
+                showToast('No se pudo procesar la foto. Intenta con otra captura.', 'err');
+            }
+        };
+
+        // --- ENVÍO A MAKE CON FORMDATA ---
+        async function sendOrderToMakeWebhook(order, captureBlob) {
+            const webhookUrl = (appState.settings.emailWebhookUrl || MAKE_DEFAULT_URL).trim();
+            const toEmail = (appState.settings.adminEmail || ADMIN_DEFAULT_EMAIL).trim();
+            const itemsSummary = order.items.map(i => `${i.title} (x${i.qty})`).join(', ');
+            const subject = `Reporte Pago Móvil — ${order.customerName} (Ref ${order.reference})`;
+            const message = [
+                'Nuevo pago reportado en la landing',
+                `Cliente: ${order.customerName}`,
+                `Cédula: ${order.cedula}`,
+                `WhatsApp: ${order.phone}`,
+                `Correo cliente: ${order.email || 'No indicado'}`,
+                `Referencia Pago Móvil: ${order.reference}`,
+                `Tasa BCV aplicada: ${Number(appState.exchangeRate).toFixed(2)} Bs/$`,
+                `Monto: ${order.totalBs} ($${Number(order.totalUsd).toFixed(2)} USD)`,
+                `Guías: ${itemsSummary}`,
+                'Revisa el capture adjunto o en el Panel Admin para confirmar.'
+            ].join('\n');
+
+            const dataUrl = order.captureDataUrl || '';
+            const base64Clean = dataUrl.includes(',') ? dataUrl.split(',')[1].replace(/\s+/g, '') : '';
+            const filename = `capture-${order.reference || 'pago'}.jpg`;
+
+            const fd = new FormData();
+            fd.append('to_email', toEmail);
+            fd.append('subject', subject);
+            fd.append('customer_name', order.customerName);
+            fd.append('customer_cedula', order.cedula);
+            fd.append('customer_whatsapp', order.phone);
+            fd.append('customer_email', order.email || '');
+            fd.append('reference', order.reference);
+            fd.append('bcv_rate', Number(appState.exchangeRate).toFixed(2));
+            fd.append('amount_bs', order.totalBs);
+            fd.append('amount_usd', Number(order.totalUsd).toFixed(2));
+            fd.append('items', itemsSummary);
+            fd.append('message', message);
+            fd.append('has_capture', String(Boolean(base64Clean)));
+            fd.append('capture_filename', filename);
+            fd.append('capture_mime_type', 'image/jpeg');
+            fd.append('capture_data_url', dataUrl);
+            fd.append('capture_base64', base64Clean);
+            fd.append('capture_base64_clean', base64Clean);
+
+            if (captureBlob) {
+                fd.append('capture_file', captureBlob, filename);
+            } else if (dataUrl.startsWith('data:image/')) {
+                fd.append('capture_file', dataUrlToBlob(dataUrl), filename);
+            }
+
+            const mailtoUrl = `mailto:${encodeURIComponent(toEmail)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+
+            try {
+                const res = await fetch(webhookUrl, { method: 'POST', body: fd });
+                const text = await res.text().catch(() => '');
+                return { ok: res.ok, status: res.status, responseText: text || 'Accepted', mailtoUrl };
+            } catch (err) {
+                try {
+                    await fetch(webhookUrl, { method: 'POST', mode: 'no-cors', body: fd });
+                    return { ok: true, status: 'enviado (no-cors)', responseText: 'Enviado a Make', mailtoUrl };
+                } catch (err2) {
+                    return { ok: false, status: 'error red', responseText: err2.message || 'Sin conexión', mailtoUrl };
+                }
+            }
+        }
+
+        window.submitDirectLandingReport = async function (event) {
+            event.preventDefault();
+            const now = Date.now();
+            if (now - lastSubmitTimestamp < 3000) return;
+
+            if (cart.length === 0) {
+                showToast('Tu carrito está vacío.', 'warn');
+                return;
+            }
+            if (!currentUploadedCaptureDataUrl) {
+                showToast('Por favor adjunta la foto de tu capture de Pago Móvil.', 'warn');
+                return;
+            }
+
+            lastSubmitTimestamp = now;
+            const btn = document.getElementById('btn-submit-report');
+            if (btn) {
+                btn.disabled = true;
+                btn.innerHTML = '<span>Enviando reporte y capture...</span>';
+            }
+
+            const name = document.getElementById('cust-name').value.trim();
+            const cedula = document.getElementById('cust-cedula-prefix').value + document.getElementById('cust-cedula').value.trim();
+            const phone = document.getElementById('cust-phone-country').value + ' ' + document.getElementById('cust-phone').value.trim();
+            const email = document.getElementById('cust-email').value.trim();
+            const reference = document.getElementById('cust-ref').value.trim();
+            const totalUsd = getCartTotalUsd();
+            const totalBs = formatBs(totalUsd);
+
+            const newOrder = {
+                id: 'ORD-' + Math.floor(100000 + Math.random() * 900000),
+                date: new Date().toLocaleString('es-VE'),
+                customerName: name,
+                cedula,
+                phone,
+                email,
+                reference,
+                items: structuredClone(cart),
+                totalUsd,
+                totalBs,
+                status: 'Pendiente',
+                captureDataUrl: currentUploadedCaptureDataUrl,
+                makeStatus: 'Enviando...'
+            };
+
+            const result = await sendOrderToMakeWebhook(newOrder, currentUploadedCaptureBlob);
+            newOrder.makeStatus = result.ok ? `Enviado (${result.status})` : `Falló (${result.responseText})`;
+
+            appState.orders.unshift(newOrder);
+            persistState();
+            applyPublicTexts();
+
+            const receipt = document.getElementById('order-receipt-screen');
+            document.getElementById('checkout-active-flow').classList.add('hidden');
+            receipt.classList.remove('hidden');
+            receipt.innerHTML = `
+                <div class="bg-white rounded-3xl p-5 border border-emerald-200 space-y-4 text-center">
+                    <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-700 mx-auto flex items-center justify-center text-2xl font-extrabold">✓</div>
+                    <h4 class="text-lg font-extrabold text-ink">¡Reporte de Pago Enviado!</h4>
+                    <p class="text-xs text-muted">Pedido <strong>${newOrder.id}</strong> • Ref: <strong class="font-mono">${escapeHtml(newOrder.reference)}</strong></p>
+                    <div class="bg-soft rounded-2xl p-3.5 text-left text-xs space-y-1">
+                        <p><strong>Cliente:</strong> ${escapeHtml(newOrder.customerName)}</p>
+                        <p><strong>Cédula:</strong> ${escapeHtml(newOrder.cedula)}</p>
+                        <p><strong>Monto:</strong> ${newOrder.totalBs} ($${totalUsd.toFixed(2)} a tasa BCV)</p>
+                        <p><strong>Estado Make/Correo:</strong> <span class="${result.ok ? 'text-emerald-700' : 'text-amber-700'} font-bold">${escapeHtml(newOrder.makeStatus)}</span></p>
+                    </div>
+                    <p class="text-xs text-muted">En cuanto confirmemos tu Pago Móvil podrás descargar tus PDFs desde el botón <strong>"Mi Pedido"</strong> ingresando tu Cédula o WhatsApp.</p>
+                    <div class="space-y-2 pt-1">
+                        <button type="button" onclick="openMyOrderModal('${escapeHtml(newOrder.cedula)}')" class="btn-charcoal w-full py-3 text-xs cursor-pointer">Ver Estado en Mi Pedido</button>
+                        <a href="${result.mailtoUrl}" class="btn-soft border border-slate-200 w-full py-2.5 text-xs inline-block">Enviar copia opcional por app de Correo</a>
+                    </div>
+                </div>
+            `;
+
+            cart = [];
+            currentUploadedCaptureDataUrl = '';
+            currentUploadedCaptureBlob = null;
+            document.getElementById('direct-payment-form').reset();
+            document.getElementById('capture-empty-prompt')?.classList.remove('hidden');
+            document.getElementById('capture-preview-box')?.classList.add('hidden');
+            if (btn) {
+                btn.disabled = false;
+                btn.innerHTML = '<i data-lucide="send" class="w-4 h-4"></i><span>Enviar Reporte de Pago</span>';
+            }
+            renderCartUI();
+            renderIcons();
+            showToast(result.ok ? '¡Reporte y capture enviados con éxito!' : 'Reporte guardado localmente (revisa Make).', result.ok ? 'ok' : 'warn');
+        };
+
+        // --- CONSULTAR MI PEDIDO ---
+        window.openMyOrderModal = function (prefillCedula) {
+            toggleCart(false);
+            const modal = document.getElementById('my-order-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            if (prefillCedula) {
+                setLookupMode('cedula');
+                const num = prefillCedula.replace(/\D/g, '');
+                document.getElementById('lookup-cedula-input').value = num;
+                runCustomerOrderLookup();
+            }
+            renderIcons();
+        };
+        window.closeMyOrderModal = function () {
+            const modal = document.getElementById('my-order-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        };
+        window.setLookupMode = function (mode) {
+            lookupMode = mode;
+            document.getElementById('lookup-cedula-box').classList.toggle('hidden', mode !== 'cedula');
+            document.getElementById('lookup-phone-box').classList.toggle('hidden', mode !== 'phone');
+            document.getElementById('lookup-tab-cedula').className = mode === 'cedula' ? 'flex-1 py-2 rounded-full text-xs font-bold bg-ink text-white cursor-pointer' : 'flex-1 py-2 rounded-full text-xs font-bold text-subink cursor-pointer';
+            document.getElementById('lookup-tab-phone').className = mode === 'phone' ? 'flex-1 py-2 rounded-full text-xs font-bold bg-ink text-white cursor-pointer' : 'flex-1 py-2 rounded-full text-xs font-bold text-subink cursor-pointer';
+        };
+
+        function getPdfLinksForOrder(order) {
+            const ids = new Set();
+            let includesGift = false;
+            order.items.forEach(item => {
+                const prod = appState.products.find(p => p.id === item.id);
+                if (!prod) return;
+                if (prod.includesGift) includesGift = true;
+                if (prod.includedIds && prod.includedIds.length) {
+                    prod.includedIds.forEach(id => ids.add(id));
+                } else {
+                    ids.add(prod.id);
+                }
+            });
+            const links = [];
+            ids.forEach(id => {
+                const p = appState.products.find(x => x.id === id);
+                if (p) links.push({ title: p.title, url: p.pdfUrl || 'https://drive.google.com/' });
+            });
+            if (includesGift) {
+                links.push({ title: '🎁 Mini-guía de Desayunos Prácticos (Regalo)', url: appState.giftPdfUrl || 'https://drive.google.com/' });
+            }
+            return links;
+        }
+
+        window.runCustomerOrderLookup = function (event) {
+            if (event) event.preventDefault();
+            const resBox = document.getElementById('order-lookup-results');
+            let matches = [];
+            if (lookupMode === 'cedula') {
+                const val = (document.getElementById('lookup-cedula-input').value || '').replace(/\D/g, '');
+                if (!val) return;
+                matches = appState.orders.filter(o => (o.cedula || '').replace(/\D/g, '') === val);
+            } else {
+                const val = (document.getElementById('lookup-phone-input').value || '').replace(/\D/g, '');
+                if (!val) return;
+                matches = appState.orders.filter(o => (o.phone || '').replace(/\D/g, '').endsWith(val));
+            }
+
+            if (matches.length === 0) {
+                resBox.innerHTML = `<div class="bg-soft rounded-2xl p-4 text-center text-xs text-muted">No encontramos pedidos registrados con esos datos. Verifica tu número o escríbenos por WhatsApp.</div>`;
+                return;
+            }
+
+            resBox.innerHTML = matches.map(o => {
+                const badge = o.status === 'Confirmado'
+                    ? 'bg-emerald-100 text-emerald-800'
+                    : o.status === 'Rechazado' ? 'bg-red-100 text-red-700' : 'bg-amber-100 text-amber-800';
+                const pdfs = o.status === 'Confirmado' ? getPdfLinksForOrder(o) : [];
+                return `
+                    <div class="border border-slate-200 rounded-2xl p-4 space-y-2.5 text-xs">
+                        <div class="flex items-center justify-between">
+                            <strong class="text-ink">${o.id} • Ref ${escapeHtml(o.reference)}</strong>
+                            <span class="px-2.5 py-0.5 rounded-full font-bold ${badge}">${o.status}</span>
+                        </div>
+                        <p class="text-muted">${o.items.map(i => `${escapeHtml(i.title)} (x${i.qty})`).join(', ')}</p>
+                        <p class="font-bold text-ink">${o.totalBs} ($${Number(o.totalUsd).toFixed(2)})</p>
+                        ${o.status === 'Confirmado' ? `
+                            <div class="pt-2 border-t border-slate-100 space-y-1.5">
+                                <p class="font-extrabold text-emerald-700">✓ ¡Pago confirmado! Descarga tus guías PDF:</p>
+                                ${pdfs.map(l => `<a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-2 px-3 rounded-xl bg-ink text-white font-bold hover:bg-inkHover">Descargar: ${escapeHtml(l.title)}</a>`).join('')}
+                            </div>
+                        ` : `<p class="text-[11px] text-muted">Tu comprobante está en revisión. Te habilitaremos las descargas muy pronto.</p>`}
+                    </div>
+                `;
+            }).join('');
+        };
+
+        // --- ADMIN LOGIN & VISTAS ---
+        window.openAdminModal = function () {
+            const m = document.getElementById('admin-login-modal');
+            if (!m) return;
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+            const passInp = document.getElementById('admin-pass-input');
+            if (passInp) setTimeout(() => passInp.focus(), 80);
+        };
+        window.closeAdminModal = function () {
+            const m = document.getElementById('admin-login-modal');
+            if (!m) return;
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+            const passInp = document.getElementById('admin-pass-input');
+            if (passInp) passInp.value = '';
+        };
+        window.submitAdminLogin = function (e) {
+            e.preventDefault();
+            const u = document.getElementById('admin-user-input').value.trim();
+            const p = document.getElementById('admin-pass-input').value.trim();
+            if ((u === 'Admin' || u === 'admin') && p === 'Sienna') {
+                closeAdminModal();
+                document.getElementById('public-view').classList.add('hidden');
+                document.getElementById('admin-view').classList.remove('hidden');
+                refreshAdminAll();
+                showToast('Bienvenido al Panel Admin');
+            } else {
+                showToast('Contraseña incorrecta', 'err');
+            }
+        };
+        window.exitAdminView = function () {
+            document.getElementById('admin-view').classList.add('hidden');
+            document.getElementById('public-view').classList.remove('hidden');
+            refreshAllLandingViews();
+        };
+
+        window.switchAdminTab = function (tab) {
+            ['orders', 'products', 'pdfs', 'settings', 'remarketing'].forEach(t => {
+                const sec = document.getElementById(`admin-sec-${t}`);
+                const btn = document.getElementById(`admin-tab-${t}`);
+                if (sec) sec.classList.toggle('hidden', t !== tab);
+                if (btn) {
+                    btn.className = t === tab
+                        ? 'admin-nav-btn px-4 py-2.5 rounded-full text-xs font-bold bg-ink text-white shrink-0 cursor-pointer'
+                        : 'admin-nav-btn px-4 py-2.5 rounded-full text-xs font-bold bg-white text-subink border border-slate-200 shrink-0 cursor-pointer';
+                }
+            });
+            if (tab === 'orders') renderAdminOrdersList();
+            if (tab === 'products') renderAdminProductsEditor();
+            if (tab === 'pdfs') renderAdminPdfLinksEditor();
+            if (tab === 'settings') loadAdminSettingsForm();
+            if (tab === 'remarketing') renderRemarketingList();
+            renderIcons();
+        };
+
+        function refreshAdminKPIs() {
+            const total = appState.orders.length;
+            const pending = appState.orders.filter(o => o.status === 'Pendiente').length;
+            const confirmedList = appState.orders.filter(o => o.status === 'Confirmado');
+            const revUsd = confirmedList.reduce((acc, o) => acc + Number(o.totalUsd || 0), 0);
+
+            const elTotal = document.getElementById('kpi-total-orders');
+            const elPend = document.getElementById('kpi-pending-count');
+            const elConf = document.getElementById('kpi-confirmed-count');
+            const elUsd = document.getElementById('kpi-revenue-usd');
+            const elBs = document.getElementById('kpi-revenue-bs');
+            if (elTotal) elTotal.textContent = total;
+            if (elPend) elPend.textContent = pending;
+            if (elConf) elConf.textContent = confirmedList.length;
+            if (elUsd) elUsd.textContent = '$' + revUsd.toFixed(2);
+            if (elBs) elBs.textContent = formatBs(revUsd);
+        }
+
+        function refreshAdminAll() {
+            refreshAdminKPIs();
+            renderAdminOrdersList();
+            renderAdminProductsEditor();
+            renderAdminPdfLinksEditor();
+            loadAdminSettingsForm();
+            renderRemarketingList();
+            renderIcons();
+        }
+
+        // --- TAB 1: PEDIDOS Y CAPTURES ---
+        window.setOrdersFilter = function (status) {
+            ordersFilter = status;
+            ['Todos', 'Pendiente', 'Confirmado', 'Rechazado'].forEach(st => {
+                const btn = document.getElementById(`ord-filter-${st}`);
+                if (!btn) return;
+                btn.className = st === status
+                    ? 'ord-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-ink text-white cursor-pointer'
+                    : 'ord-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-soft text-subink cursor-pointer';
+            });
+            renderAdminOrdersList();
+        };
+
+        window.renderAdminOrdersList = function () {
+            const listEl = document.getElementById('admin-orders-list');
+            if (!listEl) return;
+            const query = (document.getElementById('admin-orders-search')?.value || '').trim().toLowerCase();
+
+            let filtered = appState.orders.filter(o => {
+                if (ordersFilter !== 'Todos' && o.status !== ordersFilter) return false;
+                if (!query) return true;
+                return (
+                    (o.customerName || '').toLowerCase().includes(query) ||
+                    (o.cedula || '').toLowerCase().includes(query) ||
+                    (o.phone || '').toLowerCase().includes(query) ||
+                    (o.reference || '').toLowerCase().includes(query) ||
+                    (o.id || '').toLowerCase().includes(query)
+                );
+            });
+
+            if (filtered.length === 0) {
+                listEl.innerHTML = `<div class="bg-soft rounded-2xl p-6 text-center text-xs text-muted">No hay pedidos que coincidan con este filtro.</div>`;
+                return;
+            }
+
+            listEl.innerHTML = filtered.map(o => {
+                const badge = o.status === 'Confirmado'
+                    ? 'bg-emerald-100 text-emerald-800'
+                    : o.status === 'Rechazado' ? 'bg-red-100 text-red-700' : 'bg-amber-100 text-amber-800';
+                const cleanWa = String(o.phone || '').replace(/\D/g, '');
+                const waMsg = encodeURIComponent(
+                    o.status === 'Confirmado'
+                        ? `Hola ${o.customerName}, tu Pago Móvil (Ref ${o.reference}) fue confirmado. Ya puedes descargar tus guías PDF desde el botón "Mi Pedido" en nuestra página.`
+                        : `Hola ${o.customerName}, recibimos tu reporte de pago (${o.id}) y estamos verificando tu capture.`
+                );
+                return `
+                    <div class="border border-slate-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs">
+                        <div class="space-y-1">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <strong class="text-sm text-ink">${escapeHtml(o.customerName)}</strong>
+                                <span class="px-2.5 py-0.5 rounded-full font-bold ${badge}">${o.status}</span>
+                                <span class="font-mono text-muted">${o.id} • ${escapeHtml(o.date)}</span>
+                            </div>
+                            <p class="text-subink">Cédula: <strong>${escapeHtml(o.cedula)}</strong> • WhatsApp: <strong>${escapeHtml(o.phone)}</strong> • Ref: <strong class="font-mono">${escapeHtml(o.reference)}</strong></p>
+                            <p class="text-muted">${o.items.map(i => `${escapeHtml(i.title)} (x${i.qty})`).join(', ')}</p>
+                            <p class="font-extrabold text-ink">${o.totalBs} ($${Number(o.totalUsd).toFixed(2)} USD) <span class="font-normal text-muted">• Make: ${escapeHtml(o.makeStatus || 'N/A')}</span></p>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2 shrink-0">
+                            ${o.captureDataUrl ? `<button type="button" onclick="openCaptureLightbox('${o.id}')" class="px-3.5 py-2 rounded-full bg-soft hover:bg-softHover text-ink font-bold cursor-pointer">Ver Capture</button>` : ''}
+                            <button type="button" onclick="updateOrderStatus('${o.id}', 'Confirmado')" class="px-3.5 py-2 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold cursor-pointer">Confirmar</button>
+                            <button type="button" onclick="updateOrderStatus('${o.id}', 'Rechazado')" class="px-3.5 py-2 rounded-full bg-red-50 hover:bg-red-100 text-red-700 font-bold cursor-pointer">Rechazar</button>
+                            ${cleanWa ? `<a href="https://wa.me/${cleanWa}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-full bg-[#25D366] text-white font-bold">WhatsApp</a>` : ''}
+                            <button type="button" onclick="deleteOrder('${o.id}')" class="px-2.5 py-2 rounded-full text-muted hover:text-red-600 cursor-pointer" title="Eliminar">✕</button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        };
+
+        window.updateOrderStatus = function (orderId, newStatus) {
+            const ord = appState.orders.find(o => o.id === orderId);
+            if (!ord) return;
+            ord.status = newStatus;
+            persistState();
+            refreshAdminKPIs();
+            renderAdminOrdersList();
+            showToast(`Pedido ${orderId} marcado como ${newStatus}`);
+        };
+
+        window.deleteOrder = function (orderId) {
+            appState.orders = appState.orders.filter(o => o.id !== orderId);
+            persistState();
+            refreshAdminKPIs();
+            renderAdminOrdersList();
+            showToast('Pedido eliminado');
+        };
+
+        window.openCaptureLightbox = function (orderId) {
+            const ord = appState.orders.find(o => o.id === orderId);
+            if (!ord || !ord.captureDataUrl) return;
+            activeLightboxOrderId = orderId;
+            document.getElementById('lightbox-title').textContent = `Capture • ${ord.customerName} (Ref ${ord.reference})`;
+            document.getElementById('lightbox-img').src = ord.captureDataUrl;
+            const modal = document.getElementById('capture-lightbox-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        };
+
+        window.closeCaptureLightbox = function () {
+            activeLightboxOrderId = null;
+            const modal = document.getElementById('capture-lightbox-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        };
+
+        window.confirmFromLightbox = function (status) {
+            if (!activeLightboxOrderId) return;
+            updateOrderStatus(activeLightboxOrderId, status);
+            closeCaptureLightbox();
+        };
+
+        // --- TAB 2: PRODUCTOS Y PRECIOS ---
+        function renderAdminProductsEditor() {
+            const box = document.getElementById('admin-products-editor');
+            if (!box) return;
+            box.innerHTML = appState.products.map(p => `
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-center bg-soft/60 p-3.5 rounded-2xl border border-slate-200/80 text-xs">
+                    <div class="sm:col-span-4">
+                        <label class="text-[10px] font-bold text-muted block">Título</label>
+                        <input type="text" data-prod-title="${p.id}" value="${escapeHtml(p.title)}" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white font-bold">
+                    </div>
+                    <div class="sm:col-span-5">
+                        <label class="text-[10px] font-bold text-muted block">Descripción</label>
+                        <input type="text" data-prod-sub="${p.id}" value="${escapeHtml(p.subtitle)}" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white">
+                    </div>
+                    <div class="sm:col-span-3">
+                        <label class="text-[10px] font-bold text-muted block">Precio USD ($)</label>
+                        <input type="number" step="0.5" min="1" data-prod-price="${p.id}" value="${Number(p.priceUsd)}" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white font-mono font-extrabold">
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        window.saveProductsCatalog = function () {
+            appState.products.forEach(p => {
+                const t = document.querySelector(`[data-prod-title="${p.id}"]`);
+                const s = document.querySelector(`[data-prod-sub="${p.id}"]`);
+                const pr = document.querySelector(`[data-prod-price="${p.id}"]`);
+                if (t) p.title = t.value.trim() || p.title;
+                if (s) p.subtitle = s.value.trim() || p.subtitle;
+                if (pr && Number(pr.value) > 0) p.priceUsd = Number(pr.value);
+            });
+            persistState();
+            refreshAllLandingViews();
+            showToast('Catálogo y precios actualizados');
+        };
+
+        // --- TAB 3: ENLACES PDF ---
+        function renderAdminPdfLinksEditor() {
+            const box = document.getElementById('admin-pdf-links-editor');
+            if (!box) return;
+            const singleGuides = appState.products.filter(p => p.type === 'star' || p.type === 'guide');
+            box.innerHTML = singleGuides.map(p => `
+                <div class="bg-soft/60 p-3.5 rounded-2xl border border-slate-200/80 space-y-1.5 text-xs">
+                    <label class="font-extrabold text-ink block">${escapeHtml(p.title)}</label>
+                    <input type="url" data-pdf-url="${p.id}" value="${escapeHtml(p.pdfUrl || '')}" placeholder="https://drive.google.com/..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white font-mono">
+                </div>
+            `).join('') + `
+                <div class="bg-emerald-50 p-3.5 rounded-2xl border border-emerald-200 space-y-1.5 text-xs">
+                    <label class="font-extrabold text-emerald-900 block">🎁 Mini-guía de Desayunos Prácticos (Regalo)</label>
+                    <input type="url" id="admin-gift-pdf-url" value="${escapeHtml(appState.giftPdfUrl || '')}" placeholder="https://drive.google.com/..." class="w-full px-3.5 py-2.5 rounded-xl border border-emerald-200 bg-white font-mono">
+                </div>
+            `;
+        }
+
+        window.savePdfLinksConfig = function () {
+            appState.products.forEach(p => {
+                const inp = document.querySelector(`[data-pdf-url="${p.id}"]`);
+                if (inp) p.pdfUrl = inp.value.trim() || 'https://drive.google.com/';
+            });
+            const giftInp = document.getElementById('admin-gift-pdf-url');
+            if (giftInp) appState.giftPdfUrl = giftInp.value.trim() || 'https://drive.google.com/';
+            persistState();
+            showToast('Enlaces PDF guardados correctamente');
+        };
+
+        // --- TAB 4: CONFIGURACIÓN Y MAKE ---
+        function loadAdminSettingsForm() {
+            const s = appState.settings;
+            updateAdminBcvStatusText();
+            const map = {
+                'admin-input-timer': appState.timerMinutes || 15,
+                'cfg-banner-text': s.bannerText,
+                'cfg-hero-bold': s.heroBold,
+                'cfg-hero-light': s.heroLight,
+                'cfg-hero-subtitle': s.heroSubtitle,
+                'cfg-admin-email': s.adminEmail,
+                'cfg-email-webhook-url': s.emailWebhookUrl,
+                'cfg-pm-bank': s.pmBank,
+                'cfg-pm-phone': s.pmPhone,
+                'cfg-pm-id': s.pmId,
+                'cfg-whatsapp': s.whatsappNumber
+            };
+            Object.entries(map).forEach(([id, val]) => {
+                const el = document.getElementById(id);
+                if (el) el.value = val;
+            });
+        }
+
+        window.saveExchangeRate = function () {
+            const val = Number(document.getElementById('admin-input-rate')?.value);
+            if (!Number.isFinite(val) || val <= 0) {
+                showToast('Ingresa una tasa válida mayor a 0', 'err');
+                return;
+            }
+            appState.autoSyncBcv = false;
+            appState.exchangeRate = Number(val.toFixed(2));
+            persistState();
+            updateAdminBcvStatusText();
+            refreshAllLandingViews();
+            refreshAdminKPIs();
+            showToast(`Tasa manual fijada en ${appState.exchangeRate.toFixed(2)} Bs/$`);
+        };
+
+        window.saveTimerMinutes = function () {
+            const mins = Math.max(1, Math.min(120, Number(document.getElementById('admin-input-timer')?.value) || 15));
+            appState.timerMinutes = mins;
+            timerSecondsLeft = mins * 60;
+            persistState();
+            showToast(`Cronómetro reiniciado a ${mins} minutos`);
+        };
+
+        window.saveGeneralSettings = function () {
+            const s = appState.settings;
+            s.bannerText = document.getElementById('cfg-banner-text').value.trim() || s.bannerText;
+            s.heroBold = document.getElementById('cfg-hero-bold').value.trim() || s.heroBold;
+            s.heroLight = document.getElementById('cfg-hero-light').value.trim() || s.heroLight;
+            s.heroSubtitle = document.getElementById('cfg-hero-subtitle').value.trim() || s.heroSubtitle;
+            s.adminEmail = document.getElementById('cfg-admin-email').value.trim() || ADMIN_DEFAULT_EMAIL;
+            s.emailWebhookUrl = document.getElementById('cfg-email-webhook-url').value.trim() || MAKE_DEFAULT_URL;
+            s.pmBank = document.getElementById('cfg-pm-bank').value.trim() || s.pmBank;
+            s.pmPhone = document.getElementById('cfg-pm-phone').value.trim() || s.pmPhone;
+            s.pmId = document.getElementById('cfg-pm-id').value.trim() || s.pmId;
+            s.whatsappNumber = document.getElementById('cfg-whatsapp').value.trim() || s.whatsappNumber;
+            persistState();
+            refreshAllLandingViews();
+            showToast('Configuración guardada');
+        };
+
+        function createTestCaptureDataUrl() {
+            const canvas = document.createElement('canvas');
+            canvas.width = 420;
+            canvas.height = 240;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#EFF6F1';
+            ctx.fillRect(0, 0, 420, 240);
+            ctx.fillStyle = '#111827';
+            ctx.fillRect(0, 0, 420, 48);
+            ctx.fillStyle = '#FFFFFF';
+            ctx.font = 'bold 16px sans-serif';
+            ctx.fillText('COMPROBANTE DE PRUEBA - PAGO MÓVIL', 20, 30);
+            ctx.fillStyle = '#1E293B';
+            ctx.font = '14px monospace';
+            ctx.fillText('Banco: Banco de Venezuela (0102)', 20, 82);
+            ctx.fillText('Ref: 998877 • Monto: ' + formatBs(7), 20, 112);
+            ctx.fillText('Tasa BCV: ' + Number(appState.exchangeRate).toFixed(2) + ' Bs/$', 20, 142);
+            ctx.fillStyle = '#15803d';
+            ctx.font = 'bold 14px sans-serif';
+            ctx.fillText('✓ Imagen de prueba adjunta para Make', 20, 185);
+            return canvas.toDataURL('image/jpeg', 0.85);
+        }
+
+        window.sendTestPaymentReport = async function () {
+            saveGeneralSettings();
+            const diagBox = document.getElementById('make-diagnostic-box');
+            if (diagBox) {
+                diagBox.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-200', 'text-emerald-900', 'bg-red-50', 'border-red-200', 'text-red-900');
+                diagBox.classList.add('bg-soft', 'border-slate-200', 'text-ink');
+                diagBox.textContent = 'Enviando reporte y capture de prueba a Make...';
+            }
+
+            const testDataUrl = createTestCaptureDataUrl();
+            const testOrder = {
+                id: 'TEST-' + Math.floor(1000 + Math.random() * 9000),
+                customerName: 'Cliente Prueba Landing',
+                cedula: 'V-25123456',
+                phone: '+58 4121234567',
+                email: appState.settings.adminEmail,
+                reference: '998877',
+                items: [{ title: 'Método de 21 Días', qty: 1 }],
+                totalUsd: 7,
+                totalBs: formatBs(7),
+                captureDataUrl: testDataUrl
+            };
+
+            const res = await sendOrderToMakeWebhook(testOrder, dataUrlToBlob(testDataUrl));
+            if (diagBox) {
+                diagBox.classList.remove('bg-soft', 'border-slate-200', 'text-ink');
+                if (res.ok) {
+                    diagBox.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-900');
+                    diagBox.innerHTML = `<strong>✓ Envío exitoso a Make (${escapeHtml(String(res.status))}):</strong> Respuesta: <code>${escapeHtml(res.responseText)}</code>. Ya puedes mapear <code>capture_file</code> o <code>capture_base64_clean</code> en tu escenario de Make.`;
+                } else {
+                    diagBox.classList.add('bg-red-50', 'border-red-200', 'text-red-900');
+                    diagBox.innerHTML = `<strong>⚠ Error al conectar con Make:</strong> ${escapeHtml(res.responseText)}. Verifica que el escenario en Make esté encendido (ON).`;
+                }
+            }
+            showToast(res.ok ? 'Prueba enviada a Make con capture adjunto' : 'No se pudo contactar Make', res.ok ? 'ok' : 'err');
+        };
+
+        // --- TAB 5: REMARKETING CRM ---
+        window.filterRemarketing = function (seg) {
+            remarketingSegment = seg;
+            ['pending', 'confirmed', 'contacts'].forEach(s => {
+                const btn = document.getElementById(`rm-filter-${s}`);
+                if (!btn) return;
+                btn.className = s === seg
+                    ? 'rm-btn px-3.5 py-2 rounded-full text-xs font-bold bg-ink text-white cursor-pointer'
+                    : 'rm-btn px-3.5 py-2 rounded-full text-xs font-bold bg-soft text-subink cursor-pointer';
+            });
+            renderRemarketingList();
+        };
+
+        function renderRemarketingList() {
+            const box = document.getElementById('remarketing-list');
+            if (!box) return;
+            const tpl = document.getElementById('rm-template-input')?.value || 'Hola {nombre}, te escribimos de Cocina Práctica en PDF.';
+            let rows = [];
+            if (remarketingSegment === 'pending') {
+                rows = appState.orders.filter(o => o.status === 'Pendiente').map(o => ({ name: o.customerName, phone: o.phone, info: `${o.id} • ${o.totalBs}` }));
+            } else if (remarketingSegment === 'confirmed') {
+                rows = appState.orders.filter(o => o.status === 'Confirmado').map(o => ({ name: o.customerName, phone: o.phone, info: `${o.id} • Compra confirmada` }));
+            } else {
+                rows = appState.draftContacts.map(d => ({ name: d.name, phone: d.phone, info: `Borrador • ${d.date}` }));
+            }
+
+            if (rows.length === 0) {
+                box.innerHTML = `<div class="bg-soft rounded-2xl p-5 text-center text-xs text-muted">Aún no hay contactos en este segmento.</div>`;
+                return;
+            }
+
+            box.innerHTML = rows.map(r => {
+                const cleanWa = String(r.phone || '').replace(/\D/g, '');
+                const msg = encodeURIComponent(tpl.replace(/\{nombre\}/gi, r.name || ''));
+                return `
+                    <div class="flex items-center justify-between gap-3 bg-soft/60 p-3.5 rounded-2xl border border-slate-200/80 text-xs">
+                        <div>
+                            <strong class="text-ink">${escapeHtml(r.name)}</strong>
+                            <p class="text-muted">${escapeHtml(r.phone)} • ${escapeHtml(r.info)}</p>
+                        </div>
+                        ${cleanWa ? `<a href="https://wa.me/${cleanWa}?text=${msg}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-[#25D366] text-white font-bold shrink-0">Enviar WhatsApp</a>` : ''}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        window.exportRemarketingCSV = function () {
+            const lines = ['Nombre,Telefono,Tipo,Detalle'];
+            appState.orders.forEach(o => {
+                lines.push(`"${(o.customerName || '').replace(/"/g, '""')}","${o.phone}","Pedido ${o.status}","${o.totalBs}"`);
+            });
+            appState.draftContacts.forEach(d => {
+                lines.push(`"${(d.name || '').replace(/"/g, '""')}","${d.phone}","Borrador","${d.date}"`);
+            });
+            const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'clientes_cocina_practica.csv';
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('Archivo CSV descargado');
+        };
+
+        // --- REFRESCO GLOBAL E INICIALIZACIÓN ---
+        function refreshAllLandingViews() {
+            applyPublicTexts();
+            renderHeroCards();
+            renderReviews();
+            renderCombos();
+            renderGuides();
+            renderCartUI();
+            renderIcons();
+        }
+
+        refreshAllLandingViews();
+        startCountdown();
+
+        if (appState.autoSyncBcv) {
+            syncBcvRateNow(false);
+        }
+
+        if (window.location.hash === '#admin' || new URLSearchParams(window.location.search).get('admin') === '1') {
+            openAdminModal();
+        }
+    })();
+    </script>
+</body>
+</html>
